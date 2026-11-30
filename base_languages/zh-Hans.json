@@ -10905,6 +10905,11 @@
       "english": "Advertise with us",
       "value": "广告合作"
     },
+    "seo_afcchallengecupqual": {
+      "comment": "Indicator in a table for teams that qualify for the AFC Challenge League. Name of tournament.",
+      "english": "AFC Challenge League qualification",
+      "value": "亚足联挑战联赛资格"
+    },
     "seo_afcon_predictor_cta": {
       "comment": "Call to action for getting users to play the Africa Cup of Nations predictor",
       "english": "Play the Africa Cup of Nations Predictor.",
@@ -11337,6 +11342,11 @@
       "comment": "Shown as the value of estimated_fee when a transfer rumour has no estimated fee. Must agree in gender and number with the noun in estimated_fee (French: Montant estimé, Inconnu). Keep it short.",
       "english": "Unknown",
       "value": "未知"
+    },
+    "seo_europacup": {
+      "comment": "Indicator in a table for teams that qualify for the Europa Cup. Name of tournament, official name is UEFA Women's Europa Cup. See [europacupqual].",
+      "english": "Europa Cup",
+      "value": "女子欧霸杯"
     },
     "seo_europacupqual": {
       "comment": "This is a new tournament below the Champions League for Women. Official name is UEFA Women's Europa Cup https://en.wikipedia.org/wiki/UEFA_Women%27s_Europa_Cup",
@@ -12473,6 +12483,11 @@
       "english": "Winger",
       "value": "边锋"
     },
+    "seo_possiblerelegation": {
+      "comment": "Indicator in a table for positions that may be relegated depending upon the rules of the league.",
+      "english": "Possible relegation",
+      "value": "可能降级"
+    },
     "seo_pre_fill_lineup": {
       "comment": "Headline for a component containing football teams that can be used to pre-fill a lineup in a lineupbuilder.",
       "english": "Pre-fill lineup",
@@ -12672,6 +12687,26 @@
       "comment": "Indicator in a table who qualifies for the 1/8 Finals (Round of 16). See [roundof16].",
       "english": "Qualification to 1/8 Finals",
       "value": "晋级16强"
+    },
+    "seo_q1ofquarterfinals": {
+      "comment": "Indicator in a table who qualifies for the 1/4 Finals (quarter-finals).",
+      "english": "Qualification to 1/4 Finals",
+      "value": "晋级8强"
+    },
+    "seo_q1ofsemifinals": {
+      "comment": "Indicator in a table who qualifies for the semi-finals.",
+      "english": "Qualification to Semi-finals",
+      "value": "晋级4强"
+    },
+    "seo_qual_to_final_tournament": {
+      "comment": "Indicator in a qualifying group table for teams that qualify for the final tournament.",
+      "english": "Qualification to final tournament",
+      "value": "晋级决赛圈"
+    },
+    "seo_qual_to_playoffs": {
+      "comment": "Indicator in a table for teams that qualify for the playoffs.",
+      "english": "Qualification to playoffs",
+      "value": "晋级附加赛"
     },
     "seo_question_label": {
       "comment": "Label text for the question field in the create/edit poll form.",
@@ -13671,6 +13706,11 @@
     "seo_tots": {
       "english": "Team of the Season",
       "value": "赛季最佳阵容"
+    },
+    "seo_tr_afccupqual": {
+      "comment": "Indicator in a table for teams that qualify for the AFC Champions League Two. Name of tournament, see [tr_afcccup].",
+      "english": "AFC Champions League Two qualification",
+      "value": "亚足联冠军二级联赛资格"
     },
     "seo_transfer_in": {
       "comment": "Option in the transfer direction filter in the Transfer Center, showing transfers of players joining a club. Keep it short to fit a segmented button - max 15 characters. See transfer_out. See transfers_in_short.",

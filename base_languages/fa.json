@@ -2438,7 +2438,7 @@
     "accessibility_tr_afcccup": {
       "comment": "Name of tournament",
       "english": "AFC Champions League Two",
-      "value": "لیگ نخبگان آسیا دو"
+      "value": "لیگ قهرمانان آسیا دو"
     },
     "accessibility_tr_afcchampionsleague": {
       "comment": "Name of tournament",
@@ -10920,6 +10920,11 @@
       "english": "Advertise with us",
       "value": "با ما تبلیغ کنید"
     },
+    "seo_afcchallengecupqual": {
+      "comment": "Indicator in a table for teams that qualify for the AFC Challenge League. Name of tournament.",
+      "english": "AFC Challenge League qualification",
+      "value": "صعود به لیگ چالش آسیا"
+    },
     "seo_afcon_predictor_cta": {
       "comment": "Call to action for getting users to play the Africa Cup of Nations predictor",
       "english": "Play the Africa Cup of Nations Predictor.",
@@ -11352,6 +11357,11 @@
       "comment": "Shown as the value of estimated_fee when a transfer rumour has no estimated fee. Must agree in gender and number with the noun in estimated_fee (French: Montant estimé, Inconnu). Keep it short.",
       "english": "Unknown",
       "value": "نامشخص"
+    },
+    "seo_europacup": {
+      "comment": "Indicator in a table for teams that qualify for the Europa Cup. Name of tournament, official name is UEFA Women's Europa Cup. See [europacupqual].",
+      "english": "Europa Cup",
+      "value": "جام اروپا"
     },
     "seo_europacupqual": {
       "comment": "This is a new tournament below the Champions League for Women. Official name is UEFA Women's Europa Cup https://en.wikipedia.org/wiki/UEFA_Women%27s_Europa_Cup",
@@ -12490,6 +12500,11 @@
       "english": "Winger",
       "value": "وینگر"
     },
+    "seo_possiblerelegation": {
+      "comment": "Indicator in a table for positions that may be relegated depending upon the rules of the league.",
+      "english": "Possible relegation",
+      "value": "سقوط احتمالی"
+    },
     "seo_pre_fill_lineup": {
       "comment": "Headline for a component containing football teams that can be used to pre-fill a lineup in a lineupbuilder.",
       "english": "Pre-fill lineup",
@@ -12691,6 +12706,26 @@
       "comment": "Indicator in a table who qualifies for the 1/8 Finals (Round of 16). See [roundof16].",
       "english": "Qualification to 1/8 Finals",
       "value": "صعود به مرحله یک‌هشتم نهایی"
+    },
+    "seo_q1ofquarterfinals": {
+      "comment": "Indicator in a table who qualifies for the 1/4 Finals (quarter-finals).",
+      "english": "Qualification to 1/4 Finals",
+      "value": "صعود به مرحله یک‌چهارم نهایی"
+    },
+    "seo_q1ofsemifinals": {
+      "comment": "Indicator in a table who qualifies for the semi-finals.",
+      "english": "Qualification to Semi-finals",
+      "value": "صعود به مرحله نیمه‌نهایی"
+    },
+    "seo_qual_to_final_tournament": {
+      "comment": "Indicator in a qualifying group table for teams that qualify for the final tournament.",
+      "english": "Qualification to final tournament",
+      "value": "صعود به مرحله نهایی تورنمنت"
+    },
+    "seo_qual_to_playoffs": {
+      "comment": "Indicator in a table for teams that qualify for the playoffs.",
+      "english": "Qualification to playoffs",
+      "value": "صعود به مرحله پلی‌آف"
     },
     "seo_question_label": {
       "comment": "Label text for the question field in the create/edit poll form.",
@@ -13691,6 +13726,11 @@
     "seo_tots": {
       "english": "Team of the Season",
       "value": "تیم برتر فصل"
+    },
+    "seo_tr_afccupqual": {
+      "comment": "Indicator in a table for teams that qualify for the AFC Champions League Two. Name of tournament, see [tr_afcccup].",
+      "english": "AFC Champions League Two qualification",
+      "value": "صعود به لیگ قهرمانان آسیا دو"
     },
     "seo_transfer_in": {
       "comment": "Option in the transfer direction filter in the Transfer Center, showing transfers of players joining a club. Keep it short to fit a segmented button - max 15 characters. See transfer_out. See transfers_in_short.",

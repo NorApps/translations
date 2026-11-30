@@ -10928,6 +10928,11 @@
       "english": "Advertise with us",
       "value": "Bizimle reklam verin"
     },
+    "seo_afcchallengecupqual": {
+      "comment": "Indicator in a table for teams that qualify for the AFC Challenge League. Name of tournament.",
+      "english": "AFC Challenge League qualification",
+      "value": "AFC Challenge League Elemeleri"
+    },
     "seo_afcon_predictor_cta": {
       "comment": "Call to action for getting users to play the Africa Cup of Nations predictor",
       "english": "Play the Africa Cup of Nations Predictor.",
@@ -11360,6 +11365,11 @@
       "comment": "Shown as the value of estimated_fee when a transfer rumour has no estimated fee. Must agree in gender and number with the noun in estimated_fee (French: Montant estimé, Inconnu). Keep it short.",
       "english": "Unknown",
       "value": "Bilinmiyor"
+    },
+    "seo_europacup": {
+      "comment": "Indicator in a table for teams that qualify for the Europa Cup. Name of tournament, official name is UEFA Women's Europa Cup. See [europacupqual].",
+      "english": "Europa Cup",
+      "value": "Avrupa Kupası"
     },
     "seo_europacupqual": {
       "comment": "This is a new tournament below the Champions League for Women. Official name is UEFA Women's Europa Cup https://en.wikipedia.org/wiki/UEFA_Women%27s_Europa_Cup",
@@ -12497,6 +12507,11 @@
       "english": "Winger",
       "value": "Kanat Oyuncusu"
     },
+    "seo_possiblerelegation": {
+      "comment": "Indicator in a table for positions that may be relegated depending upon the rules of the league.",
+      "english": "Possible relegation",
+      "value": "Olası küme düşme"
+    },
     "seo_pre_fill_lineup": {
       "comment": "Headline for a component containing football teams that can be used to pre-fill a lineup in a lineupbuilder.",
       "english": "Pre-fill lineup",
@@ -12698,6 +12713,26 @@
       "comment": "Indicator in a table who qualifies for the 1/8 Finals (Round of 16). See [roundof16].",
       "english": "Qualification to 1/8 Finals",
       "value": "1/8 Finallerine Yükselme"
+    },
+    "seo_q1ofquarterfinals": {
+      "comment": "Indicator in a table who qualifies for the 1/4 Finals (quarter-finals).",
+      "english": "Qualification to 1/4 Finals",
+      "value": "Çeyrek Finale Yükselme"
+    },
+    "seo_q1ofsemifinals": {
+      "comment": "Indicator in a table who qualifies for the semi-finals.",
+      "english": "Qualification to Semi-finals",
+      "value": "Yarı Finale Yükselme"
+    },
+    "seo_qual_to_final_tournament": {
+      "comment": "Indicator in a qualifying group table for teams that qualify for the final tournament.",
+      "english": "Qualification to final tournament",
+      "value": "Final turnuvasına yükselme"
+    },
+    "seo_qual_to_playoffs": {
+      "comment": "Indicator in a table for teams that qualify for the playoffs.",
+      "english": "Qualification to playoffs",
+      "value": "Play-off'a yükselme"
     },
     "seo_question_label": {
       "comment": "Label text for the question field in the create/edit poll form.",
@@ -13698,6 +13733,11 @@
     "seo_tots": {
       "english": "Team of the Season",
       "value": "Sezonun Takımı"
+    },
+    "seo_tr_afccupqual": {
+      "comment": "Indicator in a table for teams that qualify for the AFC Champions League Two. Name of tournament, see [tr_afcccup].",
+      "english": "AFC Champions League Two qualification",
+      "value": "AFC Şampiyonlar Ligi II Elemeleri"
     },
     "seo_transfer_in": {
       "comment": "Option in the transfer direction filter in the Transfer Center, showing transfers of players joining a club. Keep it short to fit a segmented button - max 15 characters. See transfer_out. See transfers_in_short.",

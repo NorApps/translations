@@ -8552,6 +8552,10 @@
       "comment": "Button where user can click to get info about advertising with us.",
       "value": "Advertise with us"
     },
+    "seo_afcchallengecupqual": {
+      "comment": "Indicator in a table for teams that qualify for the AFC Challenge League. Name of tournament.",
+      "value": "AFC Challenge League qualification"
+    },
     "seo_afcon_predictor_cta": {
       "comment": "Call to action for getting users to play the Africa Cup of Nations predictor",
       "value": "Play the Africa Cup of Nations Predictor."
@@ -8897,6 +8901,10 @@
     "seo_estimated_fee_unknown": {
       "comment": "Shown as the value of estimated_fee when a transfer rumour has no estimated fee. Must agree in gender and number with the noun in estimated_fee (French: Montant estimé, Inconnu). Keep it short.",
       "value": "Unknown"
+    },
+    "seo_europacup": {
+      "comment": "Indicator in a table for teams that qualify for the Europa Cup. Name of tournament, official name is UEFA Women's Europa Cup. See [europacupqual].",
+      "value": "Europa Cup"
     },
     "seo_europacupqual": {
       "comment": "This is a new tournament below the Champions League for Women. Official name is UEFA Women's Europa Cup https://en.wikipedia.org/wiki/UEFA_Women%27s_Europa_Cup",
@@ -9800,6 +9808,10 @@
       "comment": "A label for a player that plays on the Wing like Saka on the Right wing.",
       "value": "Winger"
     },
+    "seo_possiblerelegation": {
+      "comment": "Indicator in a table for positions that may be relegated depending upon the rules of the league.",
+      "value": "Possible relegation"
+    },
     "seo_pre_fill_lineup": {
       "comment": "Headline for a component containing football teams that can be used to pre-fill a lineup in a lineupbuilder.",
       "value": "Pre-fill lineup"
@@ -9957,6 +9969,22 @@
     "seo_q1of8finals": {
       "comment": "Indicator in a table who qualifies for the 1/8 Finals (Round of 16). See [roundof16].",
       "value": "Qualification to 1/8 Finals"
+    },
+    "seo_q1ofquarterfinals": {
+      "comment": "Indicator in a table who qualifies for the 1/4 Finals (quarter-finals).",
+      "value": "Qualification to 1/4 Finals"
+    },
+    "seo_q1ofsemifinals": {
+      "comment": "Indicator in a table who qualifies for the semi-finals.",
+      "value": "Qualification to Semi-finals"
+    },
+    "seo_qual_to_final_tournament": {
+      "comment": "Indicator in a qualifying group table for teams that qualify for the final tournament.",
+      "value": "Qualification to final tournament"
+    },
+    "seo_qual_to_playoffs": {
+      "comment": "Indicator in a table for teams that qualify for the playoffs.",
+      "value": "Qualification to playoffs"
     },
     "seo_question_label": {
       "comment": "Label text for the question field in the create/edit poll form.",
@@ -10752,6 +10780,10 @@
     },
     "seo_tots": {
       "value": "Team of the Season"
+    },
+    "seo_tr_afccupqual": {
+      "comment": "Indicator in a table for teams that qualify for the AFC Champions League Two. Name of tournament, see [tr_afcccup].",
+      "value": "AFC Champions League Two qualification"
     },
     "seo_transfer_in": {
       "comment": "Option in the transfer direction filter in the Transfer Center, showing transfers of players joining a club. Keep it short to fit a segmented button - max 15 characters. See transfer_out. See transfers_in_short.",
