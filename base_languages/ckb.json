@@ -13751,7 +13751,7 @@
     "seo_tr_afccupqual": {
       "comment": "Indicator in a table for teams that qualify for the AFC Champions League Two. Name of tournament, see [tr_afcccup].",
       "english": "AFC Champions League Two qualification",
-      "value": "سەرکەوتن بۆ خولی پلە دووی یانە پاڵەوانەکانی ئاسیا"
+      "value": "سەرکەوتن بۆ خولی یانە پاڵەوانەکانی ئاسیا 2"
     },
     "seo_transfer_in": {
       "comment": "Option in the transfer direction filter in the Transfer Center, showing transfers of players joining a club. Keep it short to fit a segmented button - max 15 characters. See transfer_out. See transfers_in_short.",
