@@ -2491,9 +2491,9 @@
       "value": "Bilinmiyor"
     },
     "accessibility_use_app": {
-      "comment": "Button in the website header on phones. It opens the FotMob app on the page the user is looking at, or the app store when the app is not installed. Keep it short, about 10 characters: it shares the header with the logo, search and settings.",
+      "comment": "Button in the website header on phones. It opens the FotMob app on the page the user is looking at, or the app store when the app is not installed. Keep it short, about 10 characters: it stays on one line and shares the header with the logo, search and settings.",
       "english": "Use app",
-      "value": "Uygulamayı kullan"
+      "value": "Uygulamayı aç"
     },
     "accessibility_use_standalone": {
       "comment": "We are asking the user to use the watch app without connecting the phone app. This is a mode we call \"Standalone\". If it is difficult to translate then translate it to \"Use without phone\".",

@@ -2491,7 +2491,7 @@
       "value": "Haijulikani"
     },
     "accessibility_use_app": {
-      "comment": "Button in the website header on phones. It opens the FotMob app on the page the user is looking at, or the app store when the app is not installed. Keep it short, about 10 characters: it shares the header with the logo, search and settings.",
+      "comment": "Button in the website header on phones. It opens the FotMob app on the page the user is looking at, or the app store when the app is not installed. Keep it short, about 10 characters: it stays on one line and shares the header with the logo, search and settings.",
       "english": "Use app",
       "value": "Tumia app"
     },
