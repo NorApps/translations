@@ -2492,9 +2492,9 @@
       "value": "نەزانراو"
     },
     "accessibility_use_app": {
-      "comment": "Button in the website header on phones. It opens the FotMob app on the page the user is looking at, or the app store when the app is not installed. Keep it short, about 10 characters: it stays on one line and shares the header with the logo, search and settings.",
+      "comment": "Button in the website header on phones. It opens the FotMob app on the page the user is looking at, or the app store when the app is not installed. Keep it short, about 10 characters: it shares the header with the logo, search and settings.",
       "english": "Use app",
-      "value": "بەرنامەکە بەکاربهێنە"
+      "value": "ئەپەکە بکەرەوە"
     },
     "accessibility_use_standalone": {
       "comment": "We are asking the user to use the watch app without connecting the phone app. This is a mode we call \"Standalone\". If it is difficult to translate then translate it to \"Use without phone\".",
@@ -10271,7 +10271,7 @@
     "player injuries_player_injury_career_occurrence": {
       "comment": "Under the player's current injury, after its start date: how many times the player has had this injury in their career, counting this one. %@ is an ordinal number already formatted for your language by the app (e.g. \"9th\" in English, \"9.\" in German, \"9e\" in French), so write the phrase around it and do not add an ordinal ending yourself.",
       "english": "%@ in career",
-      "value": "جاری %@ لە ژیانی وەرزشیدا"
+      "value": "%@ جار لە ژیانی وەرزشیدا"
     },
     "player injuries_player_injury_current": {
       "comment": "Read out by screen readers on the injury the player is out with right now, in the list of a season's injuries.",
@@ -10286,12 +10286,12 @@
     "player injuries_player_injury_latest_seasons": {
       "comment": "Header above the player's most recent seasons in the Injuries card on the player profile.",
       "english": "Latest seasons",
-      "value": "دوایین وەرزەکان"
+      "value": "دواین وەرزەکان"
     },
     "player injuries_player_injury_matches_missed": {
       "comment": "Column header in the player's injury list. Each season row shows how many matches the player missed through injury out of the team's matches that season, e.g. \"7 of 18\". Keep it short. \"Missed\" means absent through injury, not lost.",
       "english": "Matches missed",
-      "value": "یارییە لەدەستدراوەکان"
+      "value": "یارییە لەدەستچووەکان"
     },
     "player injuries_player_injury_most_common": {
       "comment": "Label above the injury the player has had most often in their career, in the injury history sheet. Refers to an injury.",
@@ -10312,7 +10312,7 @@
     "player injuries_state_collapsed": {
       "comment": "Read out by screen readers on a row that is closed and hiding its details. See \"state_expanded\". A state, not an action.",
       "english": "Collapsed",
-      "value": "بچووککراوەتەوە"
+      "value": "کۆکراوەتەوە"
     },
     "player injuries_state_expanded": {
       "comment": "Read out by screen readers on a row that is open and showing its details. See \"state_collapsed\". A state, not an action.",
@@ -10943,7 +10943,7 @@
     "seo_afcchallengecupqual": {
       "comment": "Indicator in a table for teams that qualify for the AFC Challenge League. Name of tournament.",
       "english": "AFC Challenge League qualification",
-      "value": "سەرکەوتن بۆ خولی چالێنجی ئاسیا"
+      "value": "سەرکەوتن بۆ خولی چاڵنجی ئاسیا"
     },
     "seo_afcon_predictor_cta": {
       "comment": "Call to action for getting users to play the Africa Cup of Nations predictor",
@@ -12731,12 +12731,12 @@
     "seo_q1ofquarterfinals": {
       "comment": "Indicator in a table who qualifies for the 1/4 Finals (quarter-finals).",
       "english": "Qualification to 1/4 Finals",
-      "value": "سەرکەوتن بۆ چارەکی کۆتایی"
+      "value": "سەرکەوتن بۆ قۆناغی چارەکی کۆتایی"
     },
     "seo_q1ofsemifinals": {
       "comment": "Indicator in a table who qualifies for the semi-finals.",
       "english": "Qualification to Semi-finals",
-      "value": "سەرکەوتن بۆ نیوەی کۆتایی"
+      "value": "سەرکەوتن بۆ قۆناغی پێش کۆتایی"
     },
     "seo_qual_to_final_tournament": {
       "comment": "Indicator in a qualifying group table for teams that qualify for the final tournament.",
@@ -12746,7 +12746,7 @@
     "seo_qual_to_playoffs": {
       "comment": "Indicator in a table for teams that qualify for the playoffs.",
       "english": "Qualification to playoffs",
-      "value": "سەرکەوتن بۆ پلەی ئۆف"
+      "value": "سەرکەوتن بۆ قۆناغی پاشکۆ"
     },
     "seo_question_label": {
       "comment": "Label text for the question field in the create/edit poll form.",
@@ -13751,7 +13751,7 @@
     "seo_tr_afccupqual": {
       "comment": "Indicator in a table for teams that qualify for the AFC Champions League Two. Name of tournament, see [tr_afcccup].",
       "english": "AFC Champions League Two qualification",
-      "value": "سەرکەوتن بۆ خولی یانە پاڵەوانەکانی ئاسیا 2"
+      "value": "سەرکەوتن بۆ خولی پلە دووی یانە پاڵەوانەکانی ئاسیا"
     },
     "seo_transfer_in": {
       "comment": "Option in the transfer direction filter in the Transfer Center, showing transfers of players joining a club. Keep it short to fit a segmented button - max 15 characters. See transfer_out. See transfers_in_short.",
