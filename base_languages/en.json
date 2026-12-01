@@ -3011,6 +3011,10 @@
       "comment": "A label for number of errors a player has made that resulted in a goal for the opposition",
       "value": "Errors led to goal"
     },
+    "common_errors_led_to_shot": {
+      "comment": "A label for number of errors a player has made that resulted in a shot for the opposition",
+      "value": "Errors led to shot"
+    },
     "common_estimated_player_value": {
       "comment": "A transfer center label used for player transfers displaying the players estimated player/transfer value",
       "value": "Estimated player value"

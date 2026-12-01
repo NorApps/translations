@@ -357,6 +357,11 @@
       "english": "Errors led to goal",
       "value": "Errores que ocasionaron un gol"
     },
+    "common_errors_led_to_shot": {
+      "comment": "A label for number of errors a player has made that resulted in a shot for the opposition",
+      "english": "Errors led to shot",
+      "value": "Errores que provocaron un tiro"
+    },
     "common_expand_hint": {
       "comment": "This is part of an onboarding tutorial where we tell the user where to click to open or close the league. If he clicks the icon, we show all the matches in the league he clicked.",
       "english": "Click here to expand or collapse the league",

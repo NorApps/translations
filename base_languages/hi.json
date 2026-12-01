@@ -3813,6 +3813,11 @@
       "english": "Errors led to goal",
       "value": "गलतियाँ जिनके कारण गोल हुआ"
     },
+    "common_errors_led_to_shot": {
+      "comment": "A label for number of errors a player has made that resulted in a shot for the opposition",
+      "english": "Errors led to shot",
+      "value": "गलतियाँ जिनके कारण शॉट मिला"
+    },
     "common_estimated_player_value": {
       "comment": "A transfer center label used for player transfers displaying the players estimated player/transfer value",
       "english": "Estimated player value",

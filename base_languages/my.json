@@ -3808,6 +3808,11 @@
       "english": "Errors led to goal",
       "value": "ဂိုးပေးခဲ့ရသည့် အမှားများ"
     },
+    "common_errors_led_to_shot": {
+      "comment": "A label for number of errors a player has made that resulted in a shot for the opposition",
+      "english": "Errors led to shot",
+      "value": "ကန်သွင်းခွင့်ရရှိစေခဲ့သည့် အမှားများ"
+    },
     "common_estimated_player_value": {
       "comment": "A transfer center label used for player transfers displaying the players estimated player/transfer value",
       "english": "Estimated player value",
