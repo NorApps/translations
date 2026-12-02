@@ -8031,6 +8031,14 @@
       "comment": "Hint under the pitch in the pass network. Tapping a player shows only the passes that player made and received.",
       "value": "Tap a player to see their passes"
     },
+    "player injuries_no_absences": {
+      "comment": "Shown next to a team's crest in that card when the team has no injured, suspended or unavailable players.",
+      "value": "No absences"
+    },
+    "player injuries_player_availability": {
+      "comment": "Title of the match card listing each team's injured, suspended and international-duty players before kickoff.",
+      "value": "Player availability"
+    },
     "player injuries_player_injury_all_seasons": {
       "comment": "Button at the bottom of the Injuries card on the player profile. Opens the player's injury history for every season.",
       "value": "All seasons"
@@ -8065,6 +8073,10 @@
         "one": "%d time",
         "other": "%d times"
       }
+    },
+    "player injuries_show_less": {
+      "comment": "Button that collapses an expanded list back to a shorter version. Counterpart of show_all.",
+      "value": "Show less"
     },
     "player injuries_state_collapsed": {
       "comment": "Read out by screen readers on a row that is closed and hiding its details. See \"state_expanded\". A state, not an action.",

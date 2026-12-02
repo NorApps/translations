@@ -10272,6 +10272,16 @@
       "english": "Tap a player to see their passes",
       "value": "Trykk på en spiller for å se pasningene"
     },
+    "player injuries_no_absences": {
+      "comment": "Shown next to a team's crest in that card when the team has no injured, suspended or unavailable players.",
+      "english": "No absences",
+      "value": "Ingen fravær"
+    },
+    "player injuries_player_availability": {
+      "comment": "Title of the match card listing each team's injured, suspended and international-duty players before kickoff.",
+      "english": "Player availability",
+      "value": "Spillertilgjengelighet"
+    },
     "player injuries_player_injury_all_seasons": {
       "comment": "Button at the bottom of the Injuries card on the player profile. Opens the player's injury history for every season.",
       "english": "All seasons",
@@ -10317,6 +10327,11 @@
         "one": "%d gang",
         "other": "%d ganger"
       }
+    },
+    "player injuries_show_less": {
+      "comment": "Button that collapses an expanded list back to a shorter version. Counterpart of show_all.",
+      "english": "Show less",
+      "value": "Vis mindre"
     },
     "player injuries_state_collapsed": {
       "comment": "Read out by screen readers on a row that is closed and hiding its details. See \"state_expanded\". A state, not an action.",
