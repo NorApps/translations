@@ -6,6 +6,11 @@
       "english": "About",
       "value": "Über uns"
     },
+    "accessibility_accessibility_label_value": {
+      "comment": "Read aloud by screen readers: a label and its value, like \"Table position: 4\", \"Win percentage: 57%\" or \"First half: Brann\". %1$@ is the label, %2$@ the value. Change the punctuation or the order if your language writes it differently.",
+      "english": "%1$@: %2$@",
+      "value": "%1$@: %2$@"
+    },
     "accessibility_accurate_cross_team_subtitle": {
       "comment": "Label used in stats for cross success percentage (accurate/total)",
       "english": "Cross success",
@@ -403,6 +408,11 @@
       "comment": "Used as header for a list that displays all countries and their respective fifa ranking (e.g 1st - Belgium)",
       "english": "FIFA rank",
       "value": "FIFA-Rang"
+    },
+    "accessibility_fifa_ranking_points": {
+      "comment": "Read aloud by screen readers in the FIFA world ranking list, before a country's total, like \"Ranking points: 1580\". The points of the ranking, not the points a team earns in a league table.",
+      "english": "Ranking points",
+      "value": "Ranglistenpunkte"
     },
     "accessibility_finals_loser": {
       "comment": "Description of team that lost match. Eg. \"Loser SF1 vs Loser SF2\"",
@@ -7209,7 +7219,7 @@
     },
     "ios_extra_time": {
       "english": "Extra Time",
-      "value": "Nachspielzeit"
+      "value": "Verlängerung"
     },
     "ios_first_leg_spoken": {
       "comment": "VoiceOver-only. Spoken label for the first game of a multi-leg knockout tie, read before the teams and score in the bracket. Use the natural spoken phrase in your language, e.g. \"first match\" or \"first leg\", and write the ordinal as a word, never as a digit like \"1st\" or \"1.\" since screen readers pronounce those as the number one.",
@@ -14308,6 +14318,11 @@
         "one": "%d Spiel weniger",
         "other": "%d Spiele weniger"
       }
+    },
+    "table position graph_position_graph_highest_and_lowest": {
+      "comment": "Read aloud by screen readers for the table position graph, after \"Table position\": the best and the worst table position a team has had in the season so far. %1$d is the best position (closest to 1st place), %2$d the worst.",
+      "english": "Highest position %1$d, lowest %2$d",
+      "value": "Beste Platzierung %1$d, schlechteste %2$d"
     },
     "table position graph_position_graph_match_number": {
       "comment": "In the table position graph on a team page: which of the team's league matches of the season a point is for, counted from its first, like \"Match 4\". Not the round or matchday.",
