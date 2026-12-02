@@ -4268,11 +4268,11 @@
       "comment": "Goalkeeper highlight on the match player sheet. Example: 2 errors that led to a shot for the opponent. See fun_fact_made_mistake_led_to_goal_plurals.",
       "english_plurals": {
         "one": "Committed an error that led to a shot",
-        "other": "Committed %d errors that led to a shot"
+        "other": "Committed %d errors that led to shots"
       },
       "plurals": {
         "one": "Ha commesso un errore che ha portato a un tiro",
-        "other": "Ha commesso %d errori che hanno portato a un tiro"
+        "other": "Ha commesso %d errori che hanno portato a tiri"
       }
     },
     "common_fun_fact_missed_penalty_plurals": {
