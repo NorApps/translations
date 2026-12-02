@@ -905,7 +905,7 @@
     "accessibility_launcher_widget_description": {
       "comment": "Description of the small round FotMob widget in the iOS lock screen widget gallery. The widget only shows the FotMob logo and opens the app when tapped. Keep FotMob as is.",
       "english": "Open FotMob from your lock screen",
-      "value": "لەسەر شاشەی قوفڵ FotMob بکەرەوە"
+      "value": "کردنەوەی FotMob لەسەر قوفڵی شاشەکەت"
     },
     "accessibility_league_sections_nav": {
       "comment": "Invisible accessible name for the tab bar that switches between the sections of a league page on the FotMob website, read aloud by screen readers to announce the group before the user steps through it; it is never shown on screen. The tabs are things like Overview, Table, Matches, Stats and Transfers. Use a short noun phrase in the natural wording a screen-reader user of this language would expect. \"sections\" here means the parts of a page reachable via its tabs - not departments, categories or divisions.",
@@ -7008,7 +7008,7 @@
     "feature stage_feature_stage_early_access": {
       "comment": "Small label next to a feature that FotMob+ subscribers get early, before everyone else. Same tag style as \"Plus\" (feature_stage_plus).",
       "english": "Early access",
-      "value": "دەستگەیشتنی پێشوەختە"
+      "value": "دەستپێگەیشتنی پێشوەختە"
     },
     "feature stage_feature_stage_internal": {
       "comment": "Small label next to a feature that is only available to FotMob staff for internal testing.",
@@ -10276,12 +10276,12 @@
     "player injuries_no_absences": {
       "comment": "Shown next to a team's crest in that card when the team has no injured, suspended or unavailable players.",
       "english": "No absences",
-      "value": "هیچ ئامادەنەبوونێک نییە"
+      "value": "هەموویان ئامادەن"
     },
     "player injuries_player_availability": {
       "comment": "Title of the match card listing each team's injured, suspended and international-duty players before kickoff.",
       "english": "Player availability",
-      "value": "بەردەستبوونی یاریزانان"
+      "value": "یاریزانە بەردەستەکان"
     },
     "player injuries_player_injury_all_seasons": {
       "comment": "Button at the bottom of the Injuries card on the player profile. Opens the player's injury history for every season.",
