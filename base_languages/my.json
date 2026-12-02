@@ -10186,6 +10186,11 @@
       "english": "What do you think of the pass network?",
       "value": "ပေးပို့မှု ကွန်ရက်အကြောင်း သင် ဘယ်လိုထင်ပါသလဲ။"
     },
+    "pass map_pass_map_intro_description": {
+      "comment": "Text in the one-time popup that introduces the pass network (see pass_map_passing_network), shown under that title. \"Passes\" is the name of the button in the match lineup that opens the pass network; use the exact translation of the \"passes\" string so it matches the button.",
+      "english": "See how a team links up its passes. Find it under Passes in the lineup, and tap a player to see who they passed to.",
+      "value": "အသင်းတစ်သင်းရဲ့ ပေးပို့မှုတွေ ဘယ်လို ချိတ်ဆက်နေလဲ ကြည့်ပါ။ လူစာရင်းထဲက ပေးပို့မှု အောက်မှာ ရှာနိုင်ပြီး ကစားသမားတစ်ဦးကို တို့ပြီး ဘယ်သူ့ဆီ ပေးပို့ခဲ့လဲ ကြည့်နိုင်ပါတယ်။"
+    },
     "pass map_pass_map_min_passes": {
       "comment": "Legend under the pitch in the pass network: a line is drawn only between players who passed to each other at least this many times, e.g. \"5+ passes\".",
       "english_plurals": {

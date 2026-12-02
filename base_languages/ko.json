@@ -10184,6 +10184,11 @@
       "english": "What do you think of the pass network?",
       "value": "패스 네트워크는 어떠셨나요?"
     },
+    "pass map_pass_map_intro_description": {
+      "comment": "Text in the one-time popup that introduces the pass network (see pass_map_passing_network), shown under that title. \"Passes\" is the name of the button in the match lineup that opens the pass network; use the exact translation of the \"passes\" string so it matches the button.",
+      "english": "See how a team links up its passes. Find it under Passes in the lineup, and tap a player to see who they passed to.",
+      "value": "팀이 패스를 어떻게 연결하는지 확인해 보세요. 라인업의 패스에서 확인할 수 있으며, 선수를 탭하면 누구에게 패스했는지 볼 수 있습니다."
+    },
     "pass map_pass_map_min_passes": {
       "comment": "Legend under the pitch in the pass network: a line is drawn only between players who passed to each other at least this many times, e.g. \"5+ passes\".",
       "english_plurals": {

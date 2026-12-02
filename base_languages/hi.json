@@ -10205,6 +10205,11 @@
       "english": "What do you think of the pass network?",
       "value": "पासिंग नेटवर्क के बारे में आपकी क्या राय है?"
     },
+    "pass map_pass_map_intro_description": {
+      "comment": "Text in the one-time popup that introduces the pass network (see pass_map_passing_network), shown under that title. \"Passes\" is the name of the button in the match lineup that opens the pass network; use the exact translation of the \"passes\" string so it matches the button.",
+      "english": "See how a team links up its passes. Find it under Passes in the lineup, and tap a player to see who they passed to.",
+      "value": "देखें कि टीम पासों को कैसे जोड़ती है। लाइनअप में पास के तहत इसे ढूंढें और किसी खिलाड़ी पर टैप करके देखें कि उसने किसे पास दिया।"
+    },
     "pass map_pass_map_min_passes": {
       "comment": "Legend under the pitch in the pass network: a line is drawn only between players who passed to each other at least this many times, e.g. \"5+ passes\".",
       "english_plurals": {
