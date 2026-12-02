@@ -9265,6 +9265,11 @@
       "english": "Media",
       "value": "Phương tiện truyền thông"
     },
+    "notifications_mens_national_team": {
+      "comment": "Name of a country's senior men's team in the breadcrumbs above the team's page, after the country's name, e.g. Wales › Men's national team",
+      "english": "Men's national team",
+      "value": "Đội tuyển quốc gia nam"
+    },
     "notifications_minimum_x_characters": {
       "comment": "Placeholder text for text area where the user describes their problem with the app. The number is typically 20, so the string must be for plural.",
       "english": "Enter at least %d characters.",
@@ -10086,6 +10091,11 @@
       "comment": "Header indicating how many times a team has won the trophy. Like Winner (20)",
       "english": "Winner (%d)",
       "value": "Người thắng cuộc (%d)"
+    },
+    "notifications_womens_national_team": {
+      "comment": "Name of a country's senior women's team in the breadcrumbs above the team's page, after the country's name, e.g. Wales › Women's national team",
+      "english": "Women's national team",
+      "value": "Đội tuyển quốc gia nữ"
     },
     "notifications_would_you_mind_giving_feedback": {
       "comment": "Used for rating dialog, button label so keep it short",
