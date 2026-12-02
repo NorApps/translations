@@ -5491,6 +5491,10 @@
       "comment": "Small label next to a feature that is in beta: new and still being tested with users who joined the beta.",
       "value": "Beta"
     },
+    "feature stage_feature_stage_early_access": {
+      "comment": "Small label next to a feature that FotMob+ subscribers get early, before everyone else. Same tag style as \"Plus\" (feature_stage_plus).",
+      "value": "Early access"
+    },
     "feature stage_feature_stage_internal": {
       "comment": "Small label next to a feature that is only available to FotMob staff for internal testing.",
       "value": "Internal"
