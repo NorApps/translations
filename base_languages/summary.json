@@ -1,5 +1,5 @@
 {
-  "total_keys": 3019,
+  "total_keys": 3020,
   "languages": [
     "en",
     "ar",
@@ -39,178 +39,178 @@
   ],
   "coverage": {
     "en": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "ar": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "ckb": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "da": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "de": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "el": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "es": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "es-419": {
       "translated": 300,
-      "total": 3019,
-      "percentage": 9.94
+      "total": 3020,
+      "percentage": 9.93
     },
     "fa": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "fi": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "fr": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "hi": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "id": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "it": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "ja": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "ko": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "my": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "nb": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "nl": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "pl": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "pt-BR": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "pt-PT": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "ro": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "ru": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "sv": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "sw": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "th": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "tr": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "uk": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "vi": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "zh-Hans": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "en-GB": {
-      "translated": 715,
-      "total": 3019,
-      "percentage": 23.68
+      "translated": 716,
+      "total": 3020,
+      "percentage": 23.71
     },
     "bg": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "cs": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     },
     "hu": {
-      "translated": 3019,
-      "total": 3019,
+      "translated": 3020,
+      "total": 3020,
       "percentage": 100.0
     }
   }

@@ -4289,6 +4289,20 @@
         "two": "ارتكب خطأين أديا إلى هدفين"
       }
     },
+    "common_fun_fact_made_mistake_led_to_shot_plurals": {
+      "comment": "Goalkeeper highlight on the match player sheet. Example: 2 errors that led to a shot for the opponent. See fun_fact_made_mistake_led_to_goal_plurals.",
+      "english_plurals": {
+        "one": "Committed an error that led to a shot",
+        "other": "Committed %d errors that led to a shot"
+      },
+      "plurals": {
+        "few": "ارتكب %d أخطاء أدت إلى تسديدات",
+        "many": "ارتكب %d خطأً أدى إلى تسديدات",
+        "one": "ارتكب خطأً أدى إلى تسديدة",
+        "other": "ارتكب %d خطأً أدى إلى تسديدات",
+        "two": "ارتكب خطأين أديا إلى تسديدتين"
+      }
+    },
     "common_fun_fact_missed_penalty_plurals": {
       "comment": "Example: missed 2 penalties. See fun_fact_missed_penalty.",
       "english_plurals": {
