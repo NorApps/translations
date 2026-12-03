@@ -1093,6 +1093,11 @@
       "english": "Sign in to sync settings across devices or retrieve them when you set up a new device.",
       "value": "Podemos guardar tu configuración para que puedas sincronizarla con otros dispositivos o recuperarla con un nuevo dispositivo."
     },
+    "player injuries_side_by_side_view_turned_off": {
+      "comment": "Short message after turn_off_side_by_side_view was tapped. Settings is the app's Settings screen, so use the same word as the settings string.",
+      "english": "Side-by-side view is off. You can turn it back on in Settings.",
+      "value": "La vista lado a lado está desactivada. Puedes volver a activarla en Configuración."
+    },
     "pulse admin_add_pulse_item": {
       "comment": "Heading of the card in Pulse Admin where the editor creates a new item (poll, take, image, stat graphic or call to action) for the live match commentary. Do not translate the pulse part.",
       "english": "Add pulse item",

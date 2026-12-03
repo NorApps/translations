@@ -10368,6 +10368,21 @@
       "english": "Show less",
       "value": "Daha az göster"
     },
+    "player injuries_side_by_side_view": {
+      "comment": "Title of a switch in Settings, only on foldables and tablets. When on, the app shows screens like a match next to the list of matches, in two panes side by side, instead of one screen at a time. Not Android's own \"split screen\", which shows two apps.",
+      "english": "Side-by-side view",
+      "value": "Yan yana görünüm"
+    },
+    "player injuries_side_by_side_view_desc": {
+      "comment": "Description under the side_by_side_view switch in Settings, only on foldables and tablets: screens like a match open next to the list of matches instead of covering it.",
+      "english": "Show screens next to the list on large screens",
+      "value": "Büyük ekranlarda ekranları listenin yanında göster"
+    },
+    "player injuries_side_by_side_view_turned_off": {
+      "comment": "Short message after turn_off_side_by_side_view was tapped. Settings is the app's Settings screen, so use the same word as the settings string.",
+      "english": "Side-by-side view is off. You can turn it back on in Settings.",
+      "value": "Yan yana görünüm kapalı. Ayarlar'dan tekrar açabilirsin."
+    },
     "player injuries_state_collapsed": {
       "comment": "Read out by screen readers on a row that is closed and hiding its details. See \"state_expanded\". A state, not an action.",
       "english": "Collapsed",
@@ -10377,6 +10392,11 @@
       "comment": "Read out by screen readers on a row that is open and showing its details. See \"state_collapsed\". A state, not an action.",
       "english": "Expanded",
       "value": "Genişletildi"
+    },
+    "player injuries_turn_off_side_by_side_view": {
+      "comment": "Button on the empty space next to the list of matches on foldables and tablets, shown before a match is opened there. Turns off the setting side_by_side_view, so screens open one at a time again. Use the same name for the view as in side_by_side_view.",
+      "english": "Turn off side-by-side view",
+      "value": "Yan yana görünümü kapat"
     },
     "players abroad_give_feedback": {
       "comment": "Link that opens a short survey where users can tell us what they think of a feature.",
