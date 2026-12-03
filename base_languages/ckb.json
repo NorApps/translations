@@ -10219,7 +10219,7 @@
     "pass map_pass_map_intro_description": {
       "comment": "Text in the one-time popup that introduces the pass network (see pass_map_passing_network), shown under that title. \"Passes\" is the name of the button in the match lineup that opens the pass network; use the exact translation of the \"passes\" string so it matches the button.",
       "english": "See how a team links up its passes. Find it under Passes in the lineup, and tap a player to see who they passed to.",
-      "value": "ببینە چۆن یانەیەک پاسەکانی پێکەوە دەبەستێتەوە. لە پێکهاتەکەدا لەژێر بەشی پاسەکان بیدۆزەرەوە، پاشان کلیک لەسەر یاریزانێک بکە بۆ ئەوەی نەخشەی پاسەکانی ببینیت."
+      "value": "ببینە چۆن یانەیەک پاسەکانی پێکەوە دەبەستێتەوە. لە پێکهاتەکەدا لەژێر بەشی پاس بیدۆزەرەوە، پاشان کلیک لەسەر یاریزانێک بکە بۆ ئەوەی نەخشەی پاسەکانی ببینیت."
     },
     "pass map_pass_map_min_passes": {
       "comment": "Legend under the pitch in the pass network: a line is drawn only between players who passed to each other at least this many times, e.g. \"5+ passes\".",
@@ -10317,7 +10317,7 @@
     "player injuries_player_availability": {
       "comment": "Title of the match card listing each team's injured, suspended and international-duty players before kickoff.",
       "english": "Player availability",
-      "value": "یاریزانە بەردەستەکان"
+      "value": "بەردەستبوونی یاریزانان"
     },
     "player injuries_player_injury_all_seasons": {
       "comment": "Button at the bottom of the Injuries card on the player profile. Opens the player's injury history for every season.",
