@@ -1452,6 +1452,26 @@
       "english": "Expected Points (xPts) reflect the number of points a team was expected to earn from a match, based on the quality of their chances measured by Expected Goals (xG).\\n\\nxPts for a match are calculated by simulating possible outcomes using the quality of shots, expressed as xG. The simulation awards points for wins, draws, or losses based on xG.\\n\\nThe xPts are accumulated over the season to form the 'xG-table', also known as the 'Justice table', which provides an alternative view of team performance beyond actual points earned.",
       "value": "Los puntos esperados (xPts) reflejan el número de puntos que se espera que un equipo obtenga en un partido, según la calidad de sus oportunidades medidas por los goles esperados (xG).\\n\\nLos xPts de un partido se calculan simulando los posibles resultados mediante la calidad de los tiros, expresada en xG. La simulación otorga puntos por las victorias, los empates o las derrotas según los xG.\\n\\nLos xPts se acumulan a lo largo de la temporada para crear la «tabla xG», también conocida como la «tabla de la justicia», que ofrece una vista alternativa del rendimiento de un equipo más allá de los puntos reales que haya obtenido."
     },
+    "share_share_event_missed_penalty": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. The penalty went wide or hit the woodwork. %1$@ is the penalty taker, %2$@ the taker's team.",
+      "english": "%1$@ (%2$@) misses a penalty",
+      "value": "%1$@ (%2$@) falla un penal"
+    },
+    "share_share_event_own_goal": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player who scored into their own net, %2$@ the team the goal counts for.",
+      "english": "Own goal by %1$@, goal for %2$@",
+      "value": "Autogol de %1$@ – gol para %2$@"
+    },
+    "share_share_event_penalty_goal": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. A goal from a penalty kick. %1$@ is the player, %2$@ the team.",
+      "english": "%1$@ scores a penalty for %2$@!",
+      "value": "¡Gol de penal de %1$@ (%2$@)!"
+    },
+    "share_share_event_saved_penalty": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. The goalkeeper saved the penalty. %1$@ is the penalty taker, %2$@ the taker's team.",
+      "english": "%1$@ (%2$@) has a penalty saved",
+      "value": "Penal atajado a %1$@ (%2$@)"
+    },
     "stat answer box_stat_answer_position_attacking_midfielder": {
       "comment": "Plural form of \"attacking midfielder\", see \"centerattackingmidfielder\". Used as a position-filter label in SEO answer-box sentences, interpolated mid-sentence, e.g. \"... leads ... in Big chances created among attacking midfielders ...\".",
       "english": "attacking midfielders",

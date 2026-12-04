@@ -14272,6 +14272,56 @@
       "english": "Your FotMob",
       "value": "Din FotMob"
     },
+    "share_share_event_assist": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player who made the assist, %2$@ the player's team.",
+      "english": "Assist by %1$@ (%2$@)",
+      "value": "Assist av %1$@ (%2$@)"
+    },
+    "share_share_event_goal": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player, %2$@ the team. Example: Haaland scores for Man City!",
+      "english": "%1$@ scores for %2$@!",
+      "value": "%1$@ gör mål för %2$@!"
+    },
+    "share_share_event_missed_penalty": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. The penalty went wide or hit the woodwork. %1$@ is the penalty taker, %2$@ the taker's team.",
+      "english": "%1$@ (%2$@) misses a penalty",
+      "value": "%1$@ (%2$@) missar en straff"
+    },
+    "share_share_event_own_goal": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player who scored into their own net, %2$@ the team the goal counts for.",
+      "english": "Own goal by %1$@, goal for %2$@",
+      "value": "Självmål av %1$@ – mål för %2$@"
+    },
+    "share_share_event_penalty_goal": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. A goal from a penalty kick. %1$@ is the player, %2$@ the team.",
+      "english": "%1$@ scores a penalty for %2$@!",
+      "value": "%1$@ gör mål på straff för %2$@!"
+    },
+    "share_share_event_red_card": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player, %2$@ the player's team.",
+      "english": "Red card for %1$@ (%2$@)",
+      "value": "Rött kort till %1$@ (%2$@)"
+    },
+    "share_share_event_saved_penalty": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. The goalkeeper saved the penalty. %1$@ is the penalty taker, %2$@ the taker's team.",
+      "english": "%1$@ (%2$@) has a penalty saved",
+      "value": "Straffen från %1$@ (%2$@) räddas"
+    },
+    "share_share_event_substitution": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. A substitution. %1$@ is the player coming on, %2$@ the player going off, %3$@ their team.",
+      "english": "%1$@ in, %2$@ out (%3$@)",
+      "value": "%1$@ in, %2$@ ut (%3$@)"
+    },
+    "share_share_event_yellow_card": {
+      "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player, %2$@ the player's team.",
+      "english": "Yellow card for %1$@ (%2$@)",
+      "value": "Gult kort till %1$@ (%2$@)"
+    },
+    "share_share_match_versus": {
+      "comment": "Two teams in a text a user shares from a match, ahead of kickoff or in a substitution. %1$@ is the home team, %2$@ the away team. Example: Arsenal vs Chelsea",
+      "english": "%1$@ vs %2$@",
+      "value": "%1$@ mot %2$@"
+    },
     "stat answer box_stat_answer_position_attacking_midfielder": {
       "comment": "Plural form of \"attacking midfielder\", see \"centerattackingmidfielder\". Used as a position-filter label in SEO answer-box sentences, interpolated mid-sentence, e.g. \"... leads ... in Big chances created among attacking midfielders ...\".",
       "english": "attacking midfielders",
