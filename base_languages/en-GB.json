@@ -3401,6 +3401,11 @@
         "other": "%d matches"
       }
     },
+    "settings menu_settings_sync_favorites": {
+      "comment": "Subtitle under 'Your FotMob' in the website's settings menu when the user is not signed in. Tells them that signing in keeps the teams, leagues and players they follow the same on every device.",
+      "english": "Sync favorites across devices",
+      "value": "Sync favourites across devices"
+    },
     "stat answer box_stat_answer_position_center_back": {
       "comment": "Plural form of \"center-back\", see \"centerback\". Used as a position-filter label in SEO answer-box sentences, interpolated mid-sentence, e.g. \"... leads ... in Tackles per 90 among center-backs ...\".",
       "english": "center-backs",

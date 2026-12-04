@@ -14244,6 +14244,36 @@
       "english": "0 points",
       "value": "0 puntos"
     },
+    "settings menu_settings_fotmob_features": {
+      "comment": "Name read out by screen readers for the group of links in the website's settings menu to FotMob sections such as Predictor, Lineup Builder, TV schedules and Transfer Center. Not shown on screen. Keep FotMob untranslated.",
+      "english": "FotMob features",
+      "value": "Funciones de FotMob"
+    },
+    "settings menu_settings_language": {
+      "comment": "Row in the website's settings menu that opens the list of languages. Keep it short.",
+      "english": "Language",
+      "value": "Idioma"
+    },
+    "settings menu_settings_preferences": {
+      "comment": "Row in the website's settings menu, and the title of the panel it opens. The panel holds theme, language, currency, measurement system, odds format and temperature. Keep it short.",
+      "english": "Preferences",
+      "value": "Preferencias"
+    },
+    "settings menu_settings_sync_favorites": {
+      "comment": "Subtitle under 'Your FotMob' in the website's settings menu when the user is not signed in. Tells them that signing in keeps the teams, leagues and players they follow the same on every device.",
+      "english": "Sync favorites across devices",
+      "value": "Sincroniza tus favoritos en todos tus dispositivos"
+    },
+    "settings menu_settings_temperature": {
+      "comment": "Row in the website's settings menu for choosing whether match weather is shown in Celsius or Fahrenheit. Keep it short.",
+      "english": "Temperature",
+      "value": "Temperatura"
+    },
+    "settings menu_settings_your_fotmob": {
+      "comment": "Title of the row at the top of the website's settings menu when the user is not signed in, next to a Sign in button. Keep FotMob untranslated.",
+      "english": "Your FotMob",
+      "value": "Tu FotMob"
+    },
     "stat answer box_stat_answer_position_attacking_midfielder": {
       "comment": "Plural form of \"attacking midfielder\", see \"centerattackingmidfielder\". Used as a position-filter label in SEO answer-box sentences, interpolated mid-sentence, e.g. \"... leads ... in Big chances created among attacking midfielders ...\".",
       "english": "attacking midfielders",
