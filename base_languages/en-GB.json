@@ -2865,6 +2865,11 @@
       "english": "Your content has not been synced yet. Please sign out and in again if the problem persists.",
       "value": "Your content has not been synced yet. Please sign out and in again if the problem persists."
     },
+    "player injuries_notification_channel_favorite_team_goal": {
+      "comment": "Android notification category name, listed in the phone's notification settings for FotMob and in FotMob's warning when some alerts make no sound. The category holds the goal alerts for when a team the user follows scores. Counterpart of notification_sound_fav_opponent. Keep it short.",
+      "english": "Favorite team goal",
+      "value": "Favourite team goal"
+    },
     "referee_referee_last_x_years": {
       "comment": "Time window for the referee's stats in Referee Profile, e.g. \"Last 3 years\".",
       "english_plurals": {

@@ -10291,6 +10291,11 @@
       "english": "No absences",
       "value": "ပျက်ကွက်သူ မရှိပါ"
     },
+    "player injuries_notification_channel_favorite_team_goal": {
+      "comment": "Android notification category name, listed in the phone's notification settings for FotMob and in FotMob's warning when some alerts make no sound. The category holds the goal alerts for when a team the user follows scores. Counterpart of notification_sound_fav_opponent. Keep it short.",
+      "english": "Favorite team goal",
+      "value": "စိတ်ကြိုက်အသင်း ဂိုး"
+    },
     "player injuries_player_availability": {
       "comment": "Title of the match card listing each team's injured, suspended and international-duty players before kickoff.",
       "english": "Player availability",
