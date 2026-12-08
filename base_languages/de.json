@@ -377,12 +377,12 @@
     "accessibility_expected_goals_on_target_faced": {
       "comment": "Keep xGOT in the translation and check translation of expected_goals_on_target. This is a keeper stat and it is the Expected Goals on Target value of the opposition team. So if a keeper has conceded 1 goal and the opposition team has a xGOT value of 2.2 the keeper has done well since based on xG on target they should have scored 2.2 goals.",
       "english": "xGOT faced",
-      "value": "xGOT zugelassen"
+      "value": "xGOT gegen"
     },
     "accessibility_expected_goals_on_target_faced_per_90": {
       "comment": "Label used in stats for expected goals on target conceded per 90 min for keepers.",
       "english": "xGOT faced per 90",
-      "value": "xGOT zugelassen pro 90"
+      "value": "xGOT gegen pro 90"
     },
     "accessibility_facts": {
       "comment": "The main tab for the match facts. Needs to be kept short.",
@@ -3565,6 +3565,11 @@
       "english": "Countries",
       "value": "Länder"
     },
+    "common_cup_round_fmt": {
+      "comment": "Numbered round of a knockout cup competition, e.g. \"Round 1\" of a national cup such as the FA Cup, DFB-Pokal or Copa del Rey. %@ is the round number. Not a league matchday: see \"round_fmt\" for league rounds. Use the word the market's own cup uses for its early rounds.",
+      "english": "Round %@",
+      "value": "Runde %@"
+    },
     "common_currency": {
       "comment": "User can choose which currency to display in the app",
       "english": "Currency",
@@ -3902,7 +3907,7 @@
     "common_expected_goals_conceded": {
       "comment": "Keep xG in the translation and translate it as \"xG <conceded>\". Conceded is that the team concedes a goal.",
       "english": "xG conceded",
-      "value": "xG zugelassen"
+      "value": "xG gegen"
     },
     "common_expected_goals_extra_first_half": {
       "comment": "Keep xG in the translation and translate it as \"xG <first extra half translated>\"",

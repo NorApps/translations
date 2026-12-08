@@ -561,7 +561,7 @@
     "accessibility_h2h_short": {
       "comment": "Shortname of 'Head to head'. This tab shows how two teams have fared against each other in the past. Needs to be kept short. Use 'H2h' if it makes sense in the language",
       "english": "H2H",
-      "value": "เฮดทูเฮด"
+      "value": "การพบกัน"
     },
     "accessibility_headed_clearances_per_90": {
       "comment": "Clearances via head per 90",
@@ -3560,6 +3560,11 @@
       "english": "Countries",
       "value": "ประเทศ"
     },
+    "common_cup_round_fmt": {
+      "comment": "Numbered round of a knockout cup competition, e.g. \"Round 1\" of a national cup such as the FA Cup, DFB-Pokal or Copa del Rey. %@ is the round number. Not a league matchday: see \"round_fmt\" for league rounds. Use the word the market's own cup uses for its early rounds.",
+      "english": "Round %@",
+      "value": "รอบที่ %@"
+    },
     "common_currency": {
       "comment": "User can choose which currency to display in the app",
       "english": "Currency",
@@ -5023,7 +5028,7 @@
     },
     "common_matches_on_bench": {
       "english": "Matches on bench",
-      "value": "แมตช์ที่อยู่บนม้านั่ง"
+      "value": "แมตช์ที่นั่งสำรอง"
     },
     "common_matches_played": {
       "english": "Matches played",
@@ -8271,7 +8276,7 @@
     "notifications_bench": {
       "comment": "The substitutes + coach",
       "english": "Bench",
-      "value": "ม้านั่ง"
+      "value": "ตัวสำรอง"
     },
     "notifications_big_chance_created_subtitle": {
       "comment": "See \"assists\" translation",
@@ -9716,7 +9721,7 @@
     },
     "notifications_senior_career": {
       "english": "Senior career",
-      "value": "อาชีพอาวุโส"
+      "value": "ทีมชุดใหญ่"
     },
     "notifications_serbia": {
       "english": "Serbia",

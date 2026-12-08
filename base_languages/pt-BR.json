@@ -3565,6 +3565,11 @@
       "english": "Countries",
       "value": "Países"
     },
+    "common_cup_round_fmt": {
+      "comment": "Numbered round of a knockout cup competition, e.g. \"Round 1\" of a national cup such as the FA Cup, DFB-Pokal or Copa del Rey. %@ is the round number. Not a league matchday: see \"round_fmt\" for league rounds. Use the word the market's own cup uses for its early rounds.",
+      "english": "Round %@",
+      "value": "Fase %@"
+    },
     "common_currency": {
       "comment": "User can choose which currency to display in the app",
       "english": "Currency",

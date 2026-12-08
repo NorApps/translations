@@ -2821,6 +2821,10 @@
       "comment": "Header in the onboarding for the WC2018 teams (to pick the national teams to follow)",
       "value": "Countries"
     },
+    "common_cup_round_fmt": {
+      "comment": "Numbered round of a knockout cup competition, e.g. \"Round 1\" of a national cup such as the FA Cup, DFB-Pokal or Copa del Rey. %@ is the round number. Not a league matchday: see \"round_fmt\" for league rounds. Use the word the market's own cup uses for its early rounds.",
+      "value": "Round %@"
+    },
     "common_currency": {
       "comment": "User can choose which currency to display in the app",
       "value": "Currency"
