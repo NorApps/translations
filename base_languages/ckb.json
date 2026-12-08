@@ -14263,7 +14263,7 @@
     "settings menu_settings_preferences": {
       "comment": "Row in the website's settings menu, and the title of the panel it opens. The panel holds theme, language, currency, measurement system, odds format and temperature. Keep it short.",
       "english": "Preferences",
-      "value": "پەسەندکراوەکان"
+      "value": "پەسەندەکان"
     },
     "settings menu_settings_sync_favorites": {
       "comment": "Subtitle under 'Your FotMob' in the website's settings menu when the user is not signed in. Tells them that signing in keeps the teams, leagues and players they follow the same on every device.",
