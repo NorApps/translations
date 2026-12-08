@@ -8409,6 +8409,11 @@
       "english": "Crosses",
       "value": "Innlegg"
     },
+    "notifications_currency_name_with_code": {
+      "comment": "Settings > Currency subtitle and currency picker rows. %1$@ is the currency name from the system (e.g. Japanese Yen), %2$@ is the ISO code (e.g. JPY). Only change the brackets and spacing to match your language.",
+      "english": "%1$@ (%2$@)",
+      "value": "%1$@ (%2$@)"
+    },
     "notifications_customize": {
       "comment": "Button label indicating that the user want to customize the alerts for the transfers",
       "english": "Customize!",
