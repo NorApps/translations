@@ -14277,6 +14277,16 @@
       "english": "Your FotMob",
       "value": "Votre FotMob"
     },
+    "share_pulse_potm_poll_question": {
+      "comment": "Question of a Player of the Match poll in the match's live commentary, posted near full time, with the best-rated players as answers. Uses the same term as man_of_the_match. See pulse_potm_poll_question_female for women's matches.",
+      "english": "Who's your Player of the Match?",
+      "value": "Qui est pour toi le joueur du match ?"
+    },
+    "share_pulse_potm_poll_question_female": {
+      "comment": "The same question as pulse_potm_poll_question, used in matches where the data feed marks the match gender as female, so languages with grammatical gender can use the feminine form, as in man_of_the_match_female (e.g. Spanish \"jugadora del partido\").",
+      "english": "Who's your Player of the Match?",
+      "value": "Qui est pour toi la joueuse du match ?"
+    },
     "share_share_event_assist": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player who made the assist, %2$@ the player's team.",
       "english": "Assist by %1$@ (%2$@)",
