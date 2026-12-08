@@ -6164,11 +6164,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Voimme tallentaa asetuksesi, jotta voit käyttää niitä eri laitteissa tai palauttaa ne laitteen vaihdon yhteydessä."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Kirjautumistapa:"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Äänetön"

@@ -6149,11 +6149,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "ဖုန်းအသစ်ပြောင်းသည့်အခါ ဖုန်းအားလုံးတွင် တူညီမှုရှိစေရန် (သို့) ပြန်လည်ရယူနိုင်ရန် ဆက်တင်များကို ကျွန်ုပ်တို့ သိမ်းပေးထားနိုင်ပါသည်။"
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "အကောင့်ဝင်ရန်သုံးပါ"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "အသံတိတ်"
@@ -9800,7 +9795,7 @@
     },
     "notifications_sign_in_with_apple": {
       "english": "Sign in with Apple",
-      "value": "Apple အကောင့်ဖြင့် ဝင်ရန်"
+      "value": "Apple ဖြင့် ဝင်ရန်"
     },
     "notifications_sign_in_with_facebook": {
       "english": "Sign in with Facebook",

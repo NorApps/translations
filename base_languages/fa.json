@@ -6155,11 +6155,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "ما تنظیمات شما را در جایی امن نگه می‌داریم تا بتوانید در هنگام استفاده از یک دستگاه جدید، آنها را در دستگاه‌های مختلف خود همگام‌سازی یا بازیابی کنید."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "ورود با"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "بی‌صدا"

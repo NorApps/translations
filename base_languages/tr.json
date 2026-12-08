@@ -6164,11 +6164,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Ayarlarını güvende tutabilir ve böylece onları cihazların arasında eşitleyebilir veya yeni bir cihaz edindiğinde geri yükleyebilirsin."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Şununla oturum aç:"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Sessiz"
@@ -9817,7 +9812,7 @@
     },
     "notifications_sign_in_with_apple": {
       "english": "Sign in with Apple",
-      "value": "Apple ile oturum aç"
+      "value": "Apple ile giriş yap"
     },
     "notifications_sign_in_with_facebook": {
       "english": "Sign in with Facebook",

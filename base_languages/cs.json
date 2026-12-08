@@ -6205,11 +6205,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Vaše nastavení bezpečně uložíme, takže je můžete synchronizovat mezi zařízeními nebo obnovit na novém zařízení."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Přihlásit se přes"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Tiché"

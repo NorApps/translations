@@ -4835,10 +4835,6 @@
       "comment": "Header for sign-in page",
       "value": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "value": "Sign in with"
-    },
     "common_silent": {
       "value": "Silent"
     },

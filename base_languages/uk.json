@@ -6204,11 +6204,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Ми можемо зберігати Ваші налаштування в безпеці, щоб Ви могли синхронізувати їх на різних пристроях або відновити, коли отримаєте новий пристрій."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Увійти за допомогою"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Тиша"

@@ -6183,11 +6183,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Îți putem păstra setările în condiții de siguranță, astfel încât să le poți sincroniza pe mai multe dispozitive sau pentru a le prelua atunci când obții un dispozitiv nou."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Conectează-te cu"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Silențios"
@@ -9840,7 +9835,7 @@
     },
     "notifications_sign_in_with_apple": {
       "english": "Sign in with Apple",
-      "value": "Conectează-te cu Apple"
+      "value": "Conectare cu Apple"
     },
     "notifications_sign_in_with_facebook": {
       "english": "Sign in with Facebook",

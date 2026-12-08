@@ -6164,11 +6164,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Podemos manter suas configurações seguras para que você possa sincronizá-las em vários dispositivos ou recuperá-las quando receber um novo dispositivo."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Entrar com"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Silencioso"

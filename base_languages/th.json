@@ -6147,11 +6147,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "เราสามารถเก็บการตั้งค่าของคุณไว้ คุณจึงสามารถซิงค์การตั้งค่าข้ามอุปกรณ์ หรือเรียกคืนค่าเมื่อคุณมีอุปกรณ์ใหม่"
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "ลงชื่อเข้าใช้งานด้วย"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "เงียบ"
@@ -9798,7 +9793,7 @@
     },
     "notifications_sign_in_with_apple": {
       "english": "Sign in with Apple",
-      "value": "ลงชื่อเข้าใช้งานด้วย Apple"
+      "value": "เข้าสู่ระบบด้วย Apple"
     },
     "notifications_sign_in_with_facebook": {
       "english": "Sign in with Facebook",

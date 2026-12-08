@@ -6148,11 +6148,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "我们将力保您的设置安全，请放心同步，以在不同设备间使用本应用。"
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "登入使用"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "关闭"

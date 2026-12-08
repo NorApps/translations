@@ -6164,11 +6164,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Vi kan gemme dine indstillinger, så de kan synkroniseres på tværs af enheder eller genfindes, når du får en ny enhed."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Log på med"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Lydløs"
@@ -9818,7 +9813,7 @@
     },
     "notifications_sign_in_with_apple": {
       "english": "Sign in with Apple",
-      "value": "Log ind med Apple-id"
+      "value": "Log ind med Apple"
     },
     "notifications_sign_in_with_facebook": {
       "english": "Sign in with Facebook",

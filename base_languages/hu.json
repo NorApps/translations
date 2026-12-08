@@ -6165,11 +6165,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Biztonságban tartjuk a beállításaidat, így szinkronizálhatod őket az eszközeid között, vagy visszaállíthatod őket, ha új eszközt veszel."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Bejelentkezés ezzel:"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Néma"

@@ -6233,11 +6233,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "يمكننا الحفاظ على إعداداتك بأمان بحيث يمكنك مزامنتها عبر الأجهزة أو استرجاعها عند اقتناء جهاز جديد."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "تسجيل الدخول عبر"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "صامت"
@@ -9901,7 +9896,7 @@
     },
     "notifications_sign_in_with_apple": {
       "english": "Sign in with Apple",
-      "value": "سجّل الدخول باستخدام Apple"
+      "value": "تسجيل الدخول عبر Apple"
     },
     "notifications_sign_in_with_facebook": {
       "english": "Sign in with Facebook",

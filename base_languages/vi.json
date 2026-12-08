@@ -6147,11 +6147,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "Bạn có thể giữ an toàn các thiết lập của mình để có thể đồng bộ giữa các thiết bị hoặc tải về khi bạn có một thiết bị mới."
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "Đăng nhập với"
-    },
     "common_silent": {
       "english": "Silent",
       "value": "Im lặng"

@@ -6149,11 +6149,6 @@
       "english": "We can keep your settings safe so you can sync them across devices or retrieve them when you get a new device.",
       "value": "設定を保存して、デバイス間で設定を同期したり、新しいデバイスに設定を移行したりできます。"
     },
-    "common_sign_in_with": {
-      "comment": "A header for the sign-in, below will appear FB, Google and Twitter logins",
-      "english": "Sign in with",
-      "value": "次でサインイン："
-    },
     "common_silent": {
       "english": "Silent",
       "value": "サイレント"
