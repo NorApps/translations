@@ -14263,7 +14263,7 @@
     "settings menu_settings_preferences": {
       "comment": "Row in the website's settings menu, and the title of the panel it opens. The panel holds theme, language, currency, measurement system, odds format and temperature. Keep it short.",
       "english": "Preferences",
-      "value": "هەڵبژاردەکان"
+      "value": "پەسەندکراوەکان"
     },
     "settings menu_settings_sync_favorites": {
       "comment": "Subtitle under 'Your FotMob' in the website's settings menu when the user is not signed in. Tells them that signing in keeps the teams, leagues and players they follow the same on every device.",
@@ -14283,37 +14283,37 @@
     "share_pulse_potm_poll_question": {
       "comment": "Question of a Player of the Match poll in the match's live commentary, posted near full time, with the best-rated players as answers. Uses the same term as man_of_the_match. See pulse_potm_poll_question_female for women's matches.",
       "english": "Who's your Player of the Match?",
-      "value": "بە بڕوای تۆ باشترین یاریزانی یاری کێیە؟"
+      "value": "بە بڕوای تۆ باشترین یاریزانی یارییەکە کێیە؟"
     },
     "share_pulse_potm_poll_question_female": {
       "comment": "The same question as pulse_potm_poll_question, used in matches where the data feed marks the match gender as female, so languages with grammatical gender can use the feminine form, as in man_of_the_match_female (e.g. Spanish \"jugadora del partido\").",
       "english": "Who's your Player of the Match?",
-      "value": "بە بڕوای تۆ باشترین یاریزانی یاری کێیە؟"
+      "value": "بە بڕوای تۆ باشترین یاریزانی یارییەکە کێیە؟"
     },
     "share_share_event_assist": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player who made the assist, %2$@ the player's team.",
       "english": "Assist by %1$@ (%2$@)",
-      "value": "پاسی گۆڵ لەلایەن %1$@ (%2$@)"
+      "value": "ئەسیست لەلایەن %1$@ (%2$@)"
     },
     "share_share_event_goal": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player, %2$@ the team. Example: Haaland scores for Man City!",
       "english": "%1$@ scores for %2$@!",
-      "value": "%1$@ گۆڵ بۆ %2$@ تۆمار دەکات!"
+      "value": "%1$@ گۆڵی بۆ %2$@ تۆمارکرد!"
     },
     "share_share_event_missed_penalty": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. The penalty went wide or hit the woodwork. %1$@ is the penalty taker, %2$@ the taker's team.",
       "english": "%1$@ (%2$@) misses a penalty",
-      "value": "%1$@ (%2$@) لێدانی سزا بەفیڕۆ دەدات"
+      "value": "%1$@ (%2$@) لێدانی سزای لەدەستدا"
     },
     "share_share_event_own_goal": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player who scored into their own net, %2$@ the team the goal counts for.",
       "english": "Own goal by %1$@, goal for %2$@",
-      "value": "گۆڵی بەهەڵەی %1$@ – گۆڵ بۆ %2$@"
+      "value": "گۆڵێکی بەهەڵە لەخۆیان کرد %1$@ – گۆڵ بۆ %2$@"
     },
     "share_share_event_penalty_goal": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. A goal from a penalty kick. %1$@ is the player, %2$@ the team.",
       "english": "%1$@ scores a penalty for %2$@!",
-      "value": "%1$@ لە لێدانی سزاوە گۆڵ بۆ %2$@ تۆمار دەکات!"
+      "value": "%1$@ بە لێدانی سزا گۆڵی بۆ %2$@ تۆمارکرد!"
     },
     "share_share_event_red_card": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. %1$@ is the player, %2$@ the player's team.",
@@ -14323,7 +14323,7 @@
     "share_share_event_saved_penalty": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. The goalkeeper saved the penalty. %1$@ is the penalty taker, %2$@ the taker's team.",
       "english": "%1$@ (%2$@) has a penalty saved",
-      "value": "لێدانی سزای %1$@ (%2$@) ڕاگیرا"
+      "value": "لێدانی سزای %1$@ (%2$@) گەڕێندرایەوە"
     },
     "share_share_event_substitution": {
       "comment": "Text a user shares from a match event in the Facts tab of a match, ahead of the minute and after the match score. A substitution. %1$@ is the player coming on, %2$@ the player going off, %3$@ their team.",
