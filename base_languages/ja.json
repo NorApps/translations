@@ -8622,8 +8622,8 @@
     },
     "notifications_footnote_goals_and_appearances": {
       "comment": "Footnote explanation for some possibly inaccurate numbers.",
-      "english": "Number of goals and matches before 2006 may be inaccurate in some cases.",
-      "value": "2006年以前のゴール数と試合数は、正確でない場合があります。"
+      "english": "Number of goals and matches may be inaccurate in some cases.",
+      "value": "ゴール数と試合数は、正確でない場合があります。"
     },
     "notifications_fotmob_notifications_disabled": {
       "comment": "Used for \"quick tile\" in Android",

@@ -8622,8 +8622,8 @@
     },
     "notifications_footnote_goals_and_appearances": {
       "comment": "Footnote explanation for some possibly inaccurate numbers.",
-      "english": "Number of goals and matches before 2006 may be inaccurate in some cases.",
-      "value": "၂၀၀၆ ခုနှစ်မတိုင်မီက ဂိုးအရေအတွက်နဲ့ ပွဲစဉ်တွေဟာ တစ်ခါတစ်လေမှာ တိကျမှုမရှိတာမျိုး ဖြစ်နိုင်ပါတယ်။"
+      "english": "Number of goals and matches may be inaccurate in some cases.",
+      "value": "ဂိုးအရေအတွက်နဲ့ ပွဲစဉ်တွေဟာ တစ်ခါတစ်လေမှာ တိကျမှုမရှိတာမျိုး ဖြစ်နိုင်ပါတယ်။"
     },
     "notifications_fotmob_notifications_disabled": {
       "comment": "Used for \"quick tile\" in Android",

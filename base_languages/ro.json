@@ -8662,8 +8662,8 @@
     },
     "notifications_footnote_goals_and_appearances": {
       "comment": "Footnote explanation for some possibly inaccurate numbers.",
-      "english": "Number of goals and matches before 2006 may be inaccurate in some cases.",
-      "value": "Numărul de goluri și meciuri înainte de 2006 poate fi inexact în unele cazuri."
+      "english": "Number of goals and matches may be inaccurate in some cases.",
+      "value": "Numărul de goluri și meciuri poate fi inexact în unele cazuri."
     },
     "notifications_fotmob_notifications_disabled": {
       "comment": "Used for \"quick tile\" in Android",

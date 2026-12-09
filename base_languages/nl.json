@@ -8640,8 +8640,8 @@
     },
     "notifications_footnote_goals_and_appearances": {
       "comment": "Footnote explanation for some possibly inaccurate numbers.",
-      "english": "Number of goals and matches before 2006 may be inaccurate in some cases.",
-      "value": "Het aantal goals en wedstrijden voor 2006 kan in sommige gevallen onnauwkeurig zijn."
+      "english": "Number of goals and matches may be inaccurate in some cases.",
+      "value": "Het aantal goals en wedstrijden kan in sommige gevallen onnauwkeurig zijn."
     },
     "notifications_fotmob_notifications_disabled": {
       "comment": "Used for \"quick tile\" in Android",

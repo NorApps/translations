@@ -8723,8 +8723,8 @@
     },
     "notifications_footnote_goals_and_appearances": {
       "comment": "Footnote explanation for some possibly inaccurate numbers.",
-      "english": "Number of goals and matches before 2006 may be inaccurate in some cases.",
-      "value": "قد يكون عدد الأهداف والمباريات قبل 2006 غير صحيح في بعض الحالات."
+      "english": "Number of goals and matches may be inaccurate in some cases.",
+      "value": "قد يكون عدد الأهداف والمباريات غير صحيح في بعض الحالات."
     },
     "notifications_fotmob_notifications_disabled": {
       "comment": "Used for \"quick tile\" in Android",
