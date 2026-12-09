@@ -2880,7 +2880,7 @@
     "associations_young_talents": {
       "comment": "Title of a card on a country's page listing the country's most valuable men's players aged 21 or under, ranked by market value.",
       "english": "Young talents",
-      "value": "بەهرە گەنجەکان"
+      "value": "گەنجە بەهرەمەندەکان"
     },
     "associations_youth_teams": {
       "comment": "Title of a collapsible section in the national_teams card, listing a country's youth national teams (U21, U19, U17 and so on).",
@@ -10372,7 +10372,7 @@
     "player injuries_player_injury_recurring": {
       "comment": "Label above the injury the player has had most often in their career, in the injury history sheet. Refers to an injury.",
       "english": "Recurring",
-      "value": "دووبارەبووەوە"
+      "value": "زۆرترین پێکان"
     },
     "player injuries_player_injury_since": {
       "comment": "Start date of the player's current injury, shown after the injury name, like \"Muscle injury • since 22 Oct 2026\". %@ is a date. Lowercase because it follows the injury name.",
@@ -14505,17 +14505,17 @@
     "table tie-breakers_tiebreak_earlier_stage_position": {
       "comment": "A rule in the list under the table of a league that splits into groups after the regular season: teams level on points are ranked by where they finished in the regular season.",
       "english": "Position in the regular season",
-      "value": "پلە لە وەرزی ئاسایی"
+      "value": "ڕیزبەندی لە وەرزێکی ئاساییدا"
     },
     "table tie-breakers_tiebreak_fair_play": {
       "comment": "A rule in the list under a league table: among teams level on points, the team with fewer yellow and red cards ranks higher. Use the term football uses in your language.",
       "english": "Fair play",
-      "value": "یاری پاک"
+      "value": "یاری خاوێن"
     },
     "table tie-breakers_tiebreak_fewest_goals_conceded": {
       "comment": "A rule in the list under a league table: among teams level on points, the team that conceded the fewest goals ranks higher.",
       "english": "Fewest goals conceded",
-      "value": "کەمترین گۆڵی لێدراو"
+      "value": "کەمترین گۆڵ لێکران"
     },
     "table tie-breakers_tiebreak_fewest_losses": {
       "comment": "A rule in the list under a league table: among teams level on points, the team with the fewest lost matches ranks higher.",
