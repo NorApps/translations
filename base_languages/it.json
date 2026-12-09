@@ -2877,6 +2877,11 @@
       "english": "National teams",
       "value": "Nazionali"
     },
+    "associations_young_talents": {
+      "comment": "Title of a card on a country's page listing the country's most valuable men's players aged 21 or under, ranked by market value.",
+      "english": "Young talents",
+      "value": "Giovani talenti"
+    },
     "associations_youth_teams": {
       "comment": "Title of a collapsible section in the national_teams card, listing a country's youth national teams (U21, U19, U17 and so on).",
       "english": "Youth teams",
