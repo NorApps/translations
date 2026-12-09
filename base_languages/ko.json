@@ -7936,6 +7936,11 @@
       "english": "Settings",
       "value": "설정"
     },
+    "new_top_player": {
+      "comment": "Title of the pre-match card that compares the player with the most goals and assists on each team.",
+      "english": "Top player",
+      "value": "최고의 선수"
+    },
     "new_top_players": {
       "english": "Top players",
       "value": "최고의 선수들"

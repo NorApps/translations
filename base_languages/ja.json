@@ -7938,6 +7938,11 @@
       "english": "Settings",
       "value": "設定"
     },
+    "new_top_player": {
+      "comment": "Title of the pre-match card that compares the player with the most goals and assists on each team.",
+      "english": "Top player",
+      "value": "トッププレイヤー"
+    },
     "new_top_players": {
       "english": "Top players",
       "value": "トッププレイヤー"

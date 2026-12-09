@@ -8002,6 +8002,11 @@
       "english": "Settings",
       "value": "Ustawienia"
     },
+    "new_top_player": {
+      "comment": "Title of the pre-match card that compares the player with the most goals and assists on each team.",
+      "english": "Top player",
+      "value": "Najlepszy zawodnik"
+    },
     "new_top_players": {
       "english": "Top players",
       "value": "Najlepsi zawodnicy"

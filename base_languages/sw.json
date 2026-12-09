@@ -7955,6 +7955,11 @@
       "english": "Settings",
       "value": "Mipangilio"
     },
+    "new_top_player": {
+      "comment": "Title of the pre-match card that compares the player with the most goals and assists on each team.",
+      "english": "Top player",
+      "value": "Mchezaji Bora"
+    },
     "new_top_players": {
       "english": "Top players",
       "value": "Wachezaji Bora"

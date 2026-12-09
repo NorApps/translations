@@ -6237,6 +6237,10 @@
     "new_title_activity_widget_settings": {
       "value": "Settings"
     },
+    "new_top_player": {
+      "comment": "Title of the pre-match card that compares the player with the most goals and assists on each team.",
+      "value": "Top player"
+    },
     "new_top_players": {
       "value": "Top players"
     },

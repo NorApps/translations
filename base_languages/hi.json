@@ -7956,6 +7956,11 @@
       "english": "Settings",
       "value": "सेटिंग्स"
     },
+    "new_top_player": {
+      "comment": "Title of the pre-match card that compares the player with the most goals and assists on each team.",
+      "english": "Top player",
+      "value": "टॉप खिलाड़ी"
+    },
     "new_top_players": {
       "english": "Top players",
       "value": "टॉप खिलाड़ी"

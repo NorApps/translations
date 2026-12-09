@@ -8003,6 +8003,11 @@
       "english": "Settings",
       "value": "Nastavení"
     },
+    "new_top_player": {
+      "comment": "Title of the pre-match card that compares the player with the most goals and assists on each team.",
+      "english": "Top player",
+      "value": "Nejlepší hráč"
+    },
     "new_top_players": {
       "english": "Top players",
       "value": "Nejlepší hráči"
