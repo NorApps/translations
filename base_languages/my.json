@@ -14452,6 +14452,76 @@
       "english": "Provisional",
       "value": "ယာယီ"
     },
+    "table tie-breakers_tiebreak_away_goals": {
+      "comment": "A rule in the list under a league table: goals a team scored in its away matches. Also used under the head-to-head rule, for the matches between the tied teams.",
+      "english": "Away goals scored",
+      "value": "အဝေးကွင်း သွင်းဂိုး"
+    },
+    "table tie-breakers_tiebreak_away_wins": {
+      "comment": "A rule in the list under a league table: among teams level on points, the team with more wins in away matches ranks higher.",
+      "english": "Away wins",
+      "value": "အဝေးကွင်း အနိုင်ပွဲ"
+    },
+    "table tie-breakers_tiebreak_drawing_lots": {
+      "comment": "The last rule in the list under a league table: when nothing else separates teams level on points, their order is decided by drawing lots.",
+      "english": "Drawing of lots",
+      "value": "မဲနှိုက်ခြင်း"
+    },
+    "table tie-breakers_tiebreak_earlier_stage_position": {
+      "comment": "A rule in the list under the table of a league that splits into groups after the regular season: teams level on points are ranked by where they finished in the regular season.",
+      "english": "Position in the regular season",
+      "value": "ပုံမှန်ရာသီ အဆင့်"
+    },
+    "table tie-breakers_tiebreak_fair_play": {
+      "comment": "A rule in the list under a league table: among teams level on points, the team with fewer yellow and red cards ranks higher. Use the term football uses in your language.",
+      "english": "Fair play",
+      "value": "ဖဲယားပလေး"
+    },
+    "table tie-breakers_tiebreak_fewest_goals_conceded": {
+      "comment": "A rule in the list under a league table: among teams level on points, the team that conceded the fewest goals ranks higher.",
+      "english": "Fewest goals conceded",
+      "value": "အဝင်ဂိုး အနည်းဆုံး"
+    },
+    "table tie-breakers_tiebreak_fewest_losses": {
+      "comment": "A rule in the list under a league table: among teams level on points, the team with the fewest lost matches ranks higher.",
+      "english": "Fewest losses",
+      "value": "ရှုံးပွဲ အနည်းဆုံး"
+    },
+    "table tie-breakers_tiebreak_fewest_matches_played": {
+      "comment": "A rule in the list under a league table: among teams level on points, the team that has played fewer matches ranks higher.",
+      "english": "Fewest matches played",
+      "value": "ကစားပွဲ အနည်းဆုံး"
+    },
+    "table tie-breakers_tiebreak_h2h_away_goals": {
+      "comment": "A rule in the list under a league table: teams level on points are compared on the matches they played against each other, here by the goals each team scored away from home in those matches.",
+      "english": "Head-to-head away goals scored",
+      "value": "ထိပ်တိုက်တွေ့ဆုံမှု အဝေးကွင်း သွင်းဂိုး"
+    },
+    "table tie-breakers_tiebreak_h2h_goal_difference": {
+      "comment": "A rule in the list under a league table: teams level on points are compared on the matches they played against each other, here by the goal difference in those matches.",
+      "english": "Head-to-head goal difference",
+      "value": "ထိပ်တိုက်တွေ့ဆုံမှု ဂိုးကွာခြားချက်"
+    },
+    "table tie-breakers_tiebreak_h2h_goals_scored": {
+      "comment": "A rule in the list under a league table: teams level on points are compared on the matches they played against each other, here by the goals scored in those matches.",
+      "english": "Head-to-head goals scored",
+      "value": "ထိပ်တိုက်တွေ့ဆုံမှု သွင်းဂိုး"
+    },
+    "table tie-breakers_tiebreak_h2h_points": {
+      "comment": "A rule in the list under a league table: teams level on points are compared on the matches they played against each other, here by the points from those matches.",
+      "english": "Head-to-head points",
+      "value": "ထိပ်တိုက်တွေ့ဆုံမှု အမှတ်"
+    },
+    "table tie-breakers_tiebreak_h2h_wins": {
+      "comment": "A rule in the list under a league table: teams level on points are compared on the matches they played against each other, here by the wins in those matches.",
+      "english": "Head-to-head wins",
+      "value": "ထိပ်တိုက်တွေ့ဆုံမှု အနိုင်ပွဲ"
+    },
+    "table tie-breakers_tiebreak_title": {
+      "comment": "Title of a row under a league table that opens the ordered list of rules used to rank teams that are level on points. Keep it short.",
+      "english": "Tiebreaker rules",
+      "value": "အမှတ်တူ အဆင့်ခွဲ စည်းမျဉ်းများ"
+    },
     "transfer center_active_filter_age_range": {
       "comment": "Label of an active filter chip in the Transfer Center for the player age filter. %1$d is the minimum and %2$d the maximum age in years, e.g. \"Age 18 – 23\". Keep it short.",
       "english": "Age %1$d – %2$d",
