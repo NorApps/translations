@@ -7936,11 +7936,6 @@
       "english": "Settings",
       "value": "Cài đặt"
     },
-    "new_top_player": {
-      "comment": "Title of the pre-match card that compares the player with the most goals and assists on each team.",
-      "english": "Top player",
-      "value": "Cầu thủ hàng đầu"
-    },
     "new_top_players": {
       "english": "Top players",
       "value": "Top cầu thủ"
