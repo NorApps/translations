@@ -10421,6 +10421,16 @@
       "english": "Most common",
       "value": "Самая частая"
     },
+    "player injuries_player_injury_recurring": {
+      "comment": "Label above the injury the player has had most often in their career, in the injury history sheet. Refers to an injury.",
+      "english": "Recurring",
+      "value": "Повторяющаяся"
+    },
+    "player injuries_player_injury_since": {
+      "comment": "Start date of the player's current injury, shown after the injury name, like \"Muscle injury • since 22 Oct 2026\". %@ is a date. Lowercase because it follows the injury name.",
+      "english": "since %@",
+      "value": "с %@"
+    },
     "player injuries_player_injury_times_plurals": {
       "comment": "How many times the player has had their most common injury in their career, shown next to the injury name, e.g. \"Muscle injury  9 times\".",
       "english_plurals": {
