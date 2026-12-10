@@ -2734,6 +2734,10 @@
       "comment": "A menu action label allowing the user to clear all players in a lineup in lineup builder",
       "value": "Clear players"
     },
+    "common_clear_recent_searches": {
+      "comment": "Button next to the \"Recent\" header in Search. Deletes all of the user's recent searches. Keep it as short as the English.",
+      "value": "Clear"
+    },
     "common_clearance_off_the_line": {
       "comment": "Clearance off the line",
       "value": "Cleared off the line"

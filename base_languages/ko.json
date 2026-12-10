@@ -3448,6 +3448,11 @@
       "english": "Clear players",
       "value": "선수 모두 제거"
     },
+    "common_clear_recent_searches": {
+      "comment": "Button next to the \"Recent\" header in Search. Deletes all of the user's recent searches. Keep it as short as the English.",
+      "english": "Clear",
+      "value": "지우기"
+    },
     "common_clearance_off_the_line": {
       "comment": "Clearance off the line",
       "english": "Cleared off the line",

@@ -3454,6 +3454,11 @@
       "english": "Clear players",
       "value": "Játékosok eltávolítása"
     },
+    "common_clear_recent_searches": {
+      "comment": "Button next to the \"Recent\" header in Search. Deletes all of the user's recent searches. Keep it as short as the English.",
+      "english": "Clear",
+      "value": "Törlés"
+    },
     "common_clearance_off_the_line": {
       "comment": "Clearance off the line",
       "english": "Cleared off the line",
