@@ -5249,12 +5249,12 @@
     },
     "common_no_matches_today": {
       "english": "No matches in selected leagues",
-      "value": "هیچ بازی در لیگ‌های انتخاب شده درحال برگذاری نمی‌باشد"
+      "value": "هیچ بازی در لیگ‌های انتخاب شده درحال برگزاری نیست"
     },
     "common_no_results_for_query": {
       "comment": "Onboarding: not players found for the query",
       "english": "No results found for %@",
-      "value": "هیچ نتیجه ای برای %@ یافت نشد"
+      "value": "هیچ نتیجه‌ای برای %@ یافت نشد"
     },
     "common_no_results_found": {
       "english": "No results",
@@ -5263,12 +5263,12 @@
     "common_no_squad": {
       "comment": "Empty placeholder if there's no squad-info for the team",
       "english": "Squad not available",
-      "value": "پیراهن در دسترس نمی‌باشد"
+      "value": "ترکیب در دسترس نمی‌باشد"
     },
     "common_no_suggestions": {
       "comment": "Empty placeholder if there's no quick-suggestions found",
       "english": "No suggestions but hit search for results",
-      "value": "فاقد پیشنهادات، امابرای مشاهده نتایج روی جستجو بزنید"
+      "value": "فاقد پیشنهادات، اما برای مشاهده نتایج روی جستجو بزنید"
     },
     "common_no_table": {
       "english": "No table available",
@@ -5291,7 +5291,7 @@
     "common_no_tv_guid": {
       "comment": "Empty placeholder if there's no matches available on TV",
       "english": "No matches on air",
-      "value": "هیچ مسابقه ای در حال پخش نمی‌باشد"
+      "value": "هیچ مسابقه‌ای در حال پخش نیست"
     },
     "common_no_tv_selected": {
       "english": "No TV schedules selected",
@@ -5428,7 +5428,7 @@
     },
     "common_ongoing": {
       "english": "Ongoing",
-      "value": "درحال برگذاری"
+      "value": "درحال برگزاری"
     },
     "common_ontarget_scoring_att_subtitle": {
       "english": "Total shots on target",
@@ -6774,7 +6774,7 @@
     "common_widget_empty_text": {
       "comment": "Widget strings",
       "english": "No starred matches or matches with alerts today",
-      "value": "امروز هیچ مسابقه ای برگذار نمی‌شود."
+      "value": "امروز هیچ مسابقه‌ای برگزار نمی‌شود."
     },
     "common_widget_title": {
       "english": "FotMob",
