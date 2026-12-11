@@ -1322,6 +1322,14 @@
       "comment": "Heading of explanation of how the points are calculated",
       "value": "Points are calculated like this:"
     },
+    "accessibility_poll_accessibility_draw": {
+      "comment": "VoiceOver-only label for the draw option in the \"Who will win?\" poll on the match page, read after the vote results are shown. %@ is the share of votes including the percent sign, like \"26%\".",
+      "value": "%@ think it will be a draw"
+    },
+    "accessibility_poll_accessibility_team_win": {
+      "comment": "VoiceOver-only label for a team's option in the \"Who will win?\" poll on the match page, read after the vote results are shown. %1$@ is the share of votes including the percent sign, like \"74%\". %2$@ is the team name, like \"Fulham\".",
+      "value": "%1$@ think %2$@ will win"
+    },
     "accessibility_poss_won_att_3rd_per_90": {
       "comment": "Similar to 'poss_won_att_3rd_title' but per 90 min",
       "value": "Possession won final 3rd per 90"
@@ -2012,6 +2020,10 @@
     "accessibility_var_yellow_card_removed": {
       "comment": "A yellow is first given and then overturned by VAR. Most likely followed by a overturned penalty decision",
       "value": "Yellow card cancelled"
+    },
+    "accessibility_venue_accessibility_show_in_maps": {
+      "comment": "VoiceOver-only label for the map pin button next to the stadium name on the match page. Opens the stadium in Apple's Maps app, so use the name the Maps app has in your language.",
+      "value": "Show in Maps"
     },
     "accessibility_waiting_for_install": {
       "value": "Waiting for app install"

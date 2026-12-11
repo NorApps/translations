@@ -1676,6 +1676,16 @@
       "english": "Points are calculated like this:",
       "value": "Очки розраховуються так:"
     },
+    "accessibility_poll_accessibility_draw": {
+      "comment": "VoiceOver-only label for the draw option in the \"Who will win?\" poll on the match page, read after the vote results are shown. %@ is the share of votes including the percent sign, like \"26%\".",
+      "english": "%@ think it will be a draw",
+      "value": "%@ вважають, що буде нічия"
+    },
+    "accessibility_poll_accessibility_team_win": {
+      "comment": "VoiceOver-only label for a team's option in the \"Who will win?\" poll on the match page, read after the vote results are shown. %1$@ is the share of votes including the percent sign, like \"74%\". %2$@ is the team name, like \"Fulham\".",
+      "english": "%1$@ think %2$@ will win",
+      "value": "%1$@ вважають, що переможе %2$@"
+    },
     "accessibility_poss_won_att_3rd_per_90": {
       "comment": "Similar to 'poss_won_att_3rd_title' but per 90 min",
       "english": "Possession won final 3rd per 90",
@@ -2542,6 +2552,11 @@
       "comment": "A yellow is first given and then overturned by VAR. Most likely followed by a overturned penalty decision",
       "english": "Yellow card cancelled",
       "value": "Жовту картку скасовано"
+    },
+    "accessibility_venue_accessibility_show_in_maps": {
+      "comment": "VoiceOver-only label for the map pin button next to the stadium name on the match page. Opens the stadium in Apple's Maps app, so use the name the Maps app has in your language.",
+      "english": "Show in Maps",
+      "value": "Показати в Картах"
     },
     "accessibility_waiting_for_install": {
       "english": "Waiting for app install",
