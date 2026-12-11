@@ -2549,7 +2549,7 @@
     "accessibility_venue_accessibility_show_in_maps": {
       "comment": "VoiceOver-only label for the map pin button next to the stadium name on the match page. Opens the stadium in Apple's Maps app, so use the name the Maps app has in your language.",
       "english": "Show in Maps",
-      "value": "پیشاندان لە نەخشە"
+      "value": "پیشاندان لەسەر نەخشە"
     },
     "accessibility_waiting_for_install": {
       "english": "Waiting for app install",
@@ -2895,7 +2895,7 @@
     "associations_young_talents": {
       "comment": "Title of a card on a country's page listing the country's most valuable men's players aged 21 or under, ranked by market value.",
       "english": "Young talents",
-      "value": "بەهرە گەنجەکان"
+      "value": "گەنجە بەهرەمەندەکان"
     },
     "associations_youth_teams": {
       "comment": "Title of a collapsible section in the national_teams card, listing a country's youth national teams (U21, U19, U17 and so on).",
@@ -10392,7 +10392,7 @@
     "player injuries_player_injury_recurring": {
       "comment": "Label above the injury the player has had most often in their career, in the injury history sheet. Refers to an injury.",
       "english": "Recurring",
-      "value": "دووبارەبووەوە"
+      "value": "زۆرترین پێکان"
     },
     "player injuries_player_injury_since": {
       "comment": "Start date of the player's current injury, shown after the injury name, like \"Muscle injury • since 22 Oct 2026\". %@ is a date. Lowercase because it follows the injury name.",
@@ -14524,14 +14524,14 @@
         "other": "Only when the tied teams have played each other at least %d times"
       },
       "plurals": {
-        "one": "تەنها کاتێک تیمە یەکسانەکان لانیکەم %d جار ڕووبەڕووی یەکتر بووبنەوە",
-        "other": "تەنها کاتێک تیمە یەکسانەکان لانیکەم %d جار ڕووبەڕووی یەکتر بووبنەوە"
+        "one": "تەنها کاتێک یانە یەکسانەکان لانیکەم %d یارییان بەرامبەر یەکتر کردبێت",
+        "other": "تەنها کاتێک یانە یەکسانەکان لانیکەم %d یارییان بەرامبەر یەکتر کردبێت"
       }
     },
     "table tie-breakers_tiebreak_condition_two_teams": {
       "comment": "A footnote under the list of rules below a league table, after an asterisk that also marks the head-to-head rules it applies to: those rules only count when exactly two teams are level on points, not three or more.",
       "english": "Only when exactly two teams are level on points",
-      "value": "تەنها کاتێک ڕێک دوو تیم خاڵیان یەکسان بێت"
+      "value": "تەنها کاتێک کە دوو یانە یەکسان بن لە خاڵدا"
     },
     "table tie-breakers_tiebreak_drawing_lots": {
       "comment": "The last rule in the list under a league table: when nothing else separates teams level on points, their order is decided by drawing lots.",
@@ -14541,17 +14541,17 @@
     "table tie-breakers_tiebreak_earlier_stage_position": {
       "comment": "A rule in the list under the table of a league that splits into groups after the regular season: teams level on points are ranked by where they finished in the regular season.",
       "english": "Position in the regular season",
-      "value": "پلە لە وەرزی ئاسایی"
+      "value": "ڕیزبەندی لە وەرزێکی ئاساییدا"
     },
     "table tie-breakers_tiebreak_fair_play": {
       "comment": "A rule in the list under a league table: among teams level on points, the team with fewer yellow and red cards ranks higher. Use the term football uses in your language.",
       "english": "Fair play",
-      "value": "یاری پاک"
+      "value": "یاری خاوێن"
     },
     "table tie-breakers_tiebreak_fewest_goals_conceded": {
       "comment": "A rule in the list under a league table: among teams level on points, the team that conceded the fewest goals ranks higher.",
       "english": "Fewest goals conceded",
-      "value": "کەمترین گۆڵی لێدراو"
+      "value": "کەمترین گۆڵ لێکران"
     },
     "table tie-breakers_tiebreak_fewest_losses": {
       "comment": "A rule in the list under a league table: among teams level on points, the team with the fewest lost matches ranks higher.",
