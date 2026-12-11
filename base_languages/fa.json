@@ -5283,7 +5283,7 @@
     "common_no_squad": {
       "comment": "Empty placeholder if there's no squad-info for the team",
       "english": "Squad not available",
-      "value": "ترکیب در دسترس نمی‌باشد"
+      "value": "اطلاعات بازیکنان در دسترس نمی‌باشد"
     },
     "common_no_suggestions": {
       "comment": "Empty placeholder if there's no quick-suggestions found",

@@ -14531,7 +14531,7 @@
     "table tie-breakers_tiebreak_condition_two_teams": {
       "comment": "A footnote under the list of rules below a league table, after an asterisk that also marks the head-to-head rules it applies to: those rules only count when exactly two teams are level on points, not three or more.",
       "english": "Only when exactly two teams are level on points",
-      "value": "تەنها کاتێک کە دوو یانە یەکسان بن لە خاڵدا"
+      "value": "تەنها کاتێک کە ڕێک دوو یانە یەکسان بن لە خاڵدا"
     },
     "table tie-breakers_tiebreak_drawing_lots": {
       "comment": "The last rule in the list under a league table: when nothing else separates teams level on points, their order is decided by drawing lots.",
@@ -14541,7 +14541,7 @@
     "table tie-breakers_tiebreak_earlier_stage_position": {
       "comment": "A rule in the list under the table of a league that splits into groups after the regular season: teams level on points are ranked by where they finished in the regular season.",
       "english": "Position in the regular season",
-      "value": "ڕیزبەندی لە وەرزێکی ئاساییدا"
+      "value": "ڕیزبەندی لە وەرزی ئاساییدا"
     },
     "table tie-breakers_tiebreak_fair_play": {
       "comment": "A rule in the list under a league table: among teams level on points, the team with fewer yellow and red cards ranks higher. Use the term football uses in your language.",
