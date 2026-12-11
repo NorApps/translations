@@ -14500,6 +14500,22 @@
       "english": "Away wins",
       "value": "Auswärtssiege"
     },
+    "table tie-breakers_tiebreak_condition_min_meetings": {
+      "comment": "A footnote under the list of rules below a league table, after an asterisk that also marks the head-to-head rules it applies to: those rules only count once the teams level on points have played each other at least this many times. %d is the number of matches between them.",
+      "english_plurals": {
+        "one": "Only when the tied teams have played each other at least %d time",
+        "other": "Only when the tied teams have played each other at least %d times"
+      },
+      "plurals": {
+        "one": "Nur wenn die punktgleichen Teams mindestens %d Mal gegeneinander gespielt haben",
+        "other": "Nur wenn die punktgleichen Teams mindestens %d Mal gegeneinander gespielt haben"
+      }
+    },
+    "table tie-breakers_tiebreak_condition_two_teams": {
+      "comment": "A footnote under the list of rules below a league table, after an asterisk that also marks the head-to-head rules it applies to: those rules only count when exactly two teams are level on points, not three or more.",
+      "english": "Only when exactly two teams are level on points",
+      "value": "Nur wenn genau zwei Teams punktgleich sind"
+    },
     "table tie-breakers_tiebreak_drawing_lots": {
       "comment": "The last rule in the list under a league table: when nothing else separates teams level on points, their order is decided by drawing lots.",
       "english": "Drawing of lots",
