@@ -10556,10 +10556,20 @@
       "english": "Add at least one alternative",
       "value": "少なくとも1つの選択肢を追加してください"
     },
+    "pulse admin_poll_alternative_long": {
+      "comment": "Warning in the poll editor below a poll answer option (alternative) whose text is long enough to need two lines in the apps. The editor can still publish the poll. %@ is the suggested maximum number of characters, e.g. 35. See poll_alternative_too_long.",
+      "english": "Long alternatives wrap onto two lines. Try to keep it under %@ characters.",
+      "value": "長い回答選択肢は2行に折り返されます。%@文字未満に収めてください。"
+    },
     "pulse admin_poll_alternative_text_missing": {
       "comment": "Error shown at the top of the poll preview in Pulse Admin when the text of one of the poll's answer options (alternatives) has been left empty. See poll_add_alternative.",
       "english": "One of the alternatives has no text",
       "value": "回答選択肢のうち1つにテキストがありません"
+    },
+    "pulse admin_poll_alternative_too_long": {
+      "comment": "Error in the poll editor when the text of one of the poll's answer options (alternatives) is too long to show in the apps, which cut answers off after two lines. Shown below the answer field, at the top of the poll preview and on the disabled Publish button. %@ is the maximum number of characters, e.g. 53. See poll_alternative_long.",
+      "english": "Alternatives can have at most %@ characters",
+      "value": "回答選択肢は最大%@文字までです"
     },
     "pulse admin_poll_alternatives_locked": {
       "comment": "Shown in Pulse Admin when the editor changes a poll that is already published in the live match commentary. Alternatives are the answer options people can vote for in the poll.",
@@ -10585,6 +10595,11 @@
       "comment": "Error shown at the top of the poll preview in Pulse Admin when the poll question has been left empty. See question_label.",
       "english": "Question missing",
       "value": "質問がありません"
+    },
+    "pulse admin_poll_question_too_long": {
+      "comment": "Warning in the poll editor below the poll question field when the question is longer than about two lines in the apps. The editor can still publish the poll. %@ is the suggested maximum number of characters, e.g. 85.",
+      "english": "Long questions get fewer votes. Try to keep it under %@ characters.",
+      "value": "長い質問は投票数が少なくなります。%@文字未満に収めてください。"
     },
     "pulse admin_poll_see_result_view": {
       "comment": "Button below a poll preview in Pulse Admin that switches the preview to show how the poll results will look after people have voted.",

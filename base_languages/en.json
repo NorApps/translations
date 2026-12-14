@@ -8273,9 +8273,17 @@
       "comment": "Error shown at the top of the poll preview in Pulse Admin when the poll has no answer options (alternatives). See alternative_label.",
       "value": "Add at least one alternative"
     },
+    "pulse admin_poll_alternative_long": {
+      "comment": "Warning in the poll editor below a poll answer option (alternative) whose text is long enough to need two lines in the apps. The editor can still publish the poll. %@ is the suggested maximum number of characters, e.g. 35. See poll_alternative_too_long.",
+      "value": "Long alternatives wrap onto two lines. Try to keep it under %@ characters."
+    },
     "pulse admin_poll_alternative_text_missing": {
       "comment": "Error shown at the top of the poll preview in Pulse Admin when the text of one of the poll's answer options (alternatives) has been left empty. See poll_add_alternative.",
       "value": "One of the alternatives has no text"
+    },
+    "pulse admin_poll_alternative_too_long": {
+      "comment": "Error in the poll editor when the text of one of the poll's answer options (alternatives) is too long to show in the apps, which cut answers off after two lines. Shown below the answer field, at the top of the poll preview and on the disabled Publish button. %@ is the maximum number of characters, e.g. 53. See poll_alternative_long.",
+      "value": "Alternatives can have at most %@ characters"
     },
     "pulse admin_poll_alternatives_locked": {
       "comment": "Shown in Pulse Admin when the editor changes a poll that is already published in the live match commentary. Alternatives are the answer options people can vote for in the poll.",
@@ -8296,6 +8304,10 @@
     "pulse admin_poll_question_missing": {
       "comment": "Error shown at the top of the poll preview in Pulse Admin when the poll question has been left empty. See question_label.",
       "value": "Question missing"
+    },
+    "pulse admin_poll_question_too_long": {
+      "comment": "Warning in the poll editor below the poll question field when the question is longer than about two lines in the apps. The editor can still publish the poll. %@ is the suggested maximum number of characters, e.g. 85.",
+      "value": "Long questions get fewer votes. Try to keep it under %@ characters."
     },
     "pulse admin_poll_see_result_view": {
       "comment": "Button below a poll preview in Pulse Admin that switches the preview to show how the poll results will look after people have voted.",
