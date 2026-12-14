@@ -8002,6 +8002,14 @@
       "comment": "Legend under the pitch in the pass network when a line is drawn for every pair of players who passed to each other.",
       "value": "All passes"
     },
+    "pass map_pass_map_attacking_left_to_right": {
+      "comment": "Screen reader label for the arrow at the top of the pass network pitch, on wide screens. The pitch is drawn sideways, and the arrow shows which way the team attacks: here, from the left edge of the pitch to the right edge. See also pass_map_attacking_right_to_left.",
+      "value": "Attacking direction: left to right"
+    },
+    "pass map_pass_map_attacking_right_to_left": {
+      "comment": "Screen reader label for the arrow at the top of the pass network pitch, on wide screens. The pitch is drawn sideways, and the arrow shows which way the team attacks: here, from the right edge of the pitch to the left edge. See also pass_map_attacking_left_to_right.",
+      "value": "Attacking direction: right to left"
+    },
     "pass map_pass_map_completed_count": {
       "comment": "Option in the picker on the selected player's card in the pass network: shows the passes the player completed. %d is that number. Keep the number first so it stays visible if the label is cut off, and keep it short.",
       "plurals": {
