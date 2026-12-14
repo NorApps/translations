@@ -147,7 +147,7 @@
     },
     "accessibility_attacking_zones_accessibility_values": {
       "comment": "Screen reader text for one team on the match stats Attacking zones card, read right after the team name. The three values are percentages: how much of the team's attacking went down its left side, through the centre and down its right side, seen from the team's own attacking direction. Example: \"Left 33 %, centre 30 %, right 37 %\". See also attacking_zones.",
-      "english": "Left %1$@, centre %2$@, right %3$@",
+      "english": "Left %1$@, center %2$@, right %3$@",
       "value": "왼쪽 %1$@, 중앙 %2$@, 오른쪽 %3$@"
     },
     "accessibility_attempt_saved": {
