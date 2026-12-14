@@ -148,7 +148,7 @@
     "accessibility_attacking_zones_accessibility_values": {
       "comment": "Screen reader text for one team on the match stats Attacking zones card, read right after the team name. The three values are percentages: how much of the team's attacking went down its left side, through the centre and down its right side, seen from the team's own attacking direction. Example: \"Left 33 %, centre 30 %, right 37 %\". See also attacking_zones.",
       "english": "Left %1$@, centre %2$@, right %3$@",
-      "value": "چەپ %1$@، ناوەڕاست %2$@، ڕاست %3$@"
+      "value": "لای چەپ %1$@، ناوەڕاست %2$@، لای ڕاست %3$@"
     },
     "accessibility_attempt_saved": {
       "comment": "A shot result description (attempt saved by keeper)",
@@ -10593,7 +10593,7 @@
     "pulse admin_poll_alternative_too_long": {
       "comment": "Error in the poll editor when the text of one of the poll's answer options (alternatives) is too long to show in the apps, which cut answers off after two lines. Shown below the answer field, at the top of the poll preview and on the disabled Publish button. %@ is the maximum number of characters, e.g. 53. See poll_alternative_long.",
       "english": "Alternatives can have at most %@ characters",
-      "value": "هەر بژاردەیەک دەتوانێت زۆرترین %@ پیتی هەبێت"
+      "value": "هەر بژاردەیەک نابێت لە %@ پیت زیاتر بێت"
     },
     "pulse admin_poll_alternatives_locked": {
       "comment": "Shown in Pulse Admin when the editor changes a poll that is already published in the live match commentary. Alternatives are the answer options people can vote for in the poll.",
