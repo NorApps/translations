@@ -1925,6 +1925,11 @@
       "english": "Shot map",
       "value": "射门地图"
     },
+    "accessibility_shot_map_no_shots_in_period": {
+      "comment": "Screen reader text read right after the \"Shot map\" heading in match stats when the selected period (whole match, first half or second half) has no shots, so the pitch is empty. See also shot_map.",
+      "english": "No shots in this period",
+      "value": "该时段没有射门"
+    },
     "accessibility_shot_type": {
       "comment": "A label for the shot description under the shotmap (in shotmap details, left/right foot, head, etc.)",
       "english": "Shot type",
