@@ -2543,6 +2543,16 @@
       "english": "Please select the winner ;)",
       "value": "ကျေးဇူးပြုပြီး အနိုင်ရသူကို ရွေးချယ်ပါ ;)"
     },
+    "accessibility_var_no_penalty": {
+      "comment": "VAR checked a possible penalty and decided not to give one. Shown with a VAR icon in the match events.",
+      "english": "No penalty",
+      "value": "ပင်နယ်တီ မပေးပါ"
+    },
+    "accessibility_var_penalty_awarded": {
+      "comment": "VAR has given a penalty the referee did not give. Shown with a VAR icon in the match events until the penalty is taken.",
+      "english": "Penalty awarded",
+      "value": "ပင်နယ်တီ သတ်မှတ်ခဲ့ပါတယ်"
+    },
     "accessibility_var_penalty_cancelled": {
       "comment": "A penalty is first given and then overturned by VAR. We are showing a VAR icon next to this text.",
       "english": "Penalty cancelled",

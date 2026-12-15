@@ -2544,6 +2544,16 @@
       "english": "Please select the winner ;)",
       "value": "勝者を選択してください ;)"
     },
+    "accessibility_var_no_penalty": {
+      "comment": "VAR checked a possible penalty and decided not to give one. Shown with a VAR icon in the match events.",
+      "english": "No penalty",
+      "value": "PKなし"
+    },
+    "accessibility_var_penalty_awarded": {
+      "comment": "VAR has given a penalty the referee did not give. Shown with a VAR icon in the match events until the penalty is taken.",
+      "english": "Penalty awarded",
+      "value": "PK判定"
+    },
     "accessibility_var_penalty_cancelled": {
       "comment": "A penalty is first given and then overturned by VAR. We are showing a VAR icon next to this text.",
       "english": "Penalty cancelled",

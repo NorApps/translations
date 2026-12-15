@@ -254,6 +254,16 @@
       "english": "Throw in set piece",
       "value": "Saque lateral de pelota parada"
     },
+    "accessibility_var_no_penalty": {
+      "comment": "VAR checked a possible penalty and decided not to give one. Shown with a VAR icon in the match events.",
+      "english": "No penalty",
+      "value": "Sin penal"
+    },
+    "accessibility_var_penalty_awarded": {
+      "comment": "VAR has given a penalty the referee did not give. Shown with a VAR icon in the match events until the penalty is taken.",
+      "english": "Penalty awarded",
+      "value": "Penal señalado"
+    },
     "accessibility_var_penalty_cancelled": {
       "comment": "A penalty is first given and then overturned by VAR. We are showing a VAR icon next to this text.",
       "english": "Penalty cancelled",
