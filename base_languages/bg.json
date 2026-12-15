@@ -5385,6 +5385,26 @@
       "english": "Turn on notifications",
       "value": "Включи известията"
     },
+    "common_notifications_paused": {
+      "comment": "Heading of a warning shown when the user has set more alerts than the app allows, so the app has stopped sending notifications until some are removed. Shown on the notification settings screen and in a sheet when the app opens. Keep it short.",
+      "english": "Notifications are paused",
+      "value": "Известията са на пауза"
+    },
+    "common_notifications_paused_alert_count": {
+      "comment": "Text of a warning on the notification settings screen, shown below the heading \"Notifications are paused\". %1$@ is how many alerts the user has set, e.g. 5,200. %2$@ is the highest number allowed, e.g. 5,000. %3$@ is how many alerts the user has to remove, which can be any number from 1 and up, e.g. 200. All three are already formatted numbers, so the wording must work for any number.",
+      "english": "You have %1$@ alerts and the limit is %2$@. Remove %3$@ to turn notifications back on.",
+      "value": "Брой известия: %1$@. Лимит: %2$@. Премахни %3$@, за да включиш отново известията."
+    },
+    "common_notifications_paused_description": {
+      "comment": "Body text of a sheet shown when the app opens and the user has set more alerts than the app allows. It explains why notifications have stopped and what the user can do. Shown below the heading \"Notifications are paused\".",
+      "english": "You have more alerts than we can deliver, so notifications are turned off for now. Remove some alerts to turn them back on.",
+      "value": "Имаш повече известия, отколкото можем да доставим, затова засега са изключени. Премахни някои от тях, за да ги включиш отново."
+    },
+    "common_notifications_paused_too_many_alerts": {
+      "comment": "Short warning that the app has stopped sending notifications because the user has set too many alerts. Shown in a small message at the bottom of the screen, under the Notifications row in the menu and in notification troubleshooting. Keep it short.",
+      "english": "Notifications are paused. You have too many alerts.",
+      "value": "Известията са на пауза. Имаш твърде много."
+    },
     "common_notstarted": {
       "english": "Not started",
       "value": "Не е започнал"
