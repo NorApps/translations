@@ -10689,6 +10689,11 @@
       "english": "Please fill out all required fields",
       "value": "필수 항목을 모두 입력해 주세요"
     },
+    "pulse admin_pulse_fix_and_publish": {
+      "comment": "Button that corrects the text and publishes it. See publish.",
+      "english": "Fix and publish",
+      "value": "수정 후 게시하기"
+    },
     "pulse admin_pulse_go_to_publish": {
       "comment": "Button in the Pulse Admin form that scrolls to the preview of the item being created, where the Publish button is. The Publish part should be the same as the translation for the Publish button: See publish.",
       "english": "Go to Publish",
@@ -10773,6 +10778,31 @@
       "comment": "Heading above previews in Pulse Admin: the item being created, shown as it will look in the live match commentary, and a photo shown full screen. Not a match preview.",
       "english": "Preview",
       "value": "미리보기"
+    },
+    "pulse admin_pulse_proofread_correction": {
+      "comment": "Label above the corrected text, which follows on the next line. See pulse_proofread_original.",
+      "english": "Suggested",
+      "value": "추천 수정안"
+    },
+    "pulse admin_pulse_proofread_description": {
+      "comment": "Text below the title pulse_proofread_title. Mistakes here are typos, missing words and wrong grammar.",
+      "english": "We found possible mistakes in the text.",
+      "value": "텍스트에서 오류일 수 있는 부분을 발견했습니다."
+    },
+    "pulse admin_pulse_proofread_original": {
+      "comment": "Label above the user's own text, which follows on the next line. See pulse_proofread_correction.",
+      "english": "You wrote",
+      "value": "작성한 내용"
+    },
+    "pulse admin_pulse_proofread_title": {
+      "comment": "Title of a dialog with a text and a corrected version of it. The buttons are pulse_fix_and_publish and pulse_publish_anyway.",
+      "english": "Fix before publishing?",
+      "value": "게시하기 전에 수정할까요?"
+    },
+    "pulse admin_pulse_publish_anyway": {
+      "comment": "Button that publishes the text as it is, without corrections. See publish.",
+      "english": "Publish anyway",
+      "value": "그대로 게시하기"
     },
     "pulse admin_pulse_publish_failed": {
       "comment": "Error notification in Pulse Admin when an item could not be published to the live match commentary.",
