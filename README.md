@@ -92,6 +92,7 @@ Click your language to start translating:
 |----------|------|------|
 | Arabic | ar | [`ar.json`](base_languages/ar.json) |
 | Burmese | my | [`my.json`](base_languages/my.json) |
+| Central Kurdish | ckb | [`ckb.json`](base_languages/ckb.json) |
 | Chinese (Simplified) | zh-Hans | [`zh-Hans.json`](base_languages/zh-Hans.json) |
 | Danish | da | [`da.json`](base_languages/da.json) |
 | Dutch | nl | [`nl.json`](base_languages/nl.json) |
