@@ -6474,7 +6474,7 @@
       "value": "主题"
     },
     "common_theme_auto": {
-      "comment": "Option to choose the Default theme for the app",
+      "comment": "Option to follow the system default. Used for the app theme and for the measurement system setting",
       "english": "System default",
       "value": "系统默认"
     },
