@@ -148,7 +148,7 @@
     "accessibility_attacking_zones_accessibility_values": {
       "comment": "Screen reader text for one team on the match stats Attacking zones card, read right after the team name. The three values are percentages: how much of the team's attacking went down its left side, through the centre and down its right side, seen from the team's own attacking direction. Example: \"Left 33 %, centre 30 %, right 37 %\". See also attacking_zones.",
       "english": "Left %1$@, center %2$@, right %3$@",
-      "value": "چەپ %1$@، ناوەڕاست %2$@، ڕاست %3$@"
+      "value": "لای چەپ %1$@، ناوەڕاست %2$@، لای ڕاست %3$@"
     },
     "accessibility_attempt_saved": {
       "comment": "A shot result description (attempt saved by keeper)",
@@ -1932,7 +1932,7 @@
     "accessibility_shot_map_no_shots_in_period": {
       "comment": "Screen reader text read right after the \"Shot map\" heading in match stats when the selected period (whole match, first half or second half) has no shots, so the pitch is empty. See also shot_map.",
       "english": "No shots in this period",
-      "value": "لەم ماوەیەدا هیچ شووتێک نییە"
+      "value": "لەم ماوەیەدا هیچ شووتێک نەکراوە"
     },
     "accessibility_shot_type": {
       "comment": "A label for the shot description under the shotmap (in shotmap details, left/right foot, head, etc.)",
@@ -2549,12 +2549,12 @@
     "accessibility_var_no_penalty": {
       "comment": "VAR checked a possible penalty and decided not to give one. Shown with a VAR icon in the match events.",
       "english": "No penalty",
-      "value": "پێنالتی نەدرا"
+      "value": "لێدانی سزا نییە"
     },
     "accessibility_var_penalty_awarded": {
       "comment": "VAR has given a penalty the referee did not give. Shown with a VAR icon in the match events until the penalty is taken.",
       "english": "Penalty awarded",
-      "value": "پێنالتی دانرا"
+      "value": "لێدانی سزایە"
     },
     "accessibility_var_penalty_cancelled": {
       "comment": "A penalty is first given and then overturned by VAR. We are showing a VAR icon next to this text.",
@@ -5408,17 +5408,17 @@
     "common_notifications_paused_alert_count": {
       "comment": "Text of a warning on the notification settings screen, shown below the heading \"Notifications are paused\". %1$@ is how many alerts the user has set, e.g. 5,200. %2$@ is the highest number allowed, e.g. 5,000. %3$@ is how many alerts the user has to remove, which can be any number from 1 and up, e.g. 200. All three are already formatted numbers, so the wording must work for any number.",
       "english": "You have %1$@ alerts and the limit is %2$@. Remove %3$@ to turn notifications back on.",
-      "value": "%1$@ ئاگادارکەرەوەت هەیە و سنوورەکە %2$@ دانەیە. %3$@ دانە لاببە بۆ ئەوەی ئاگادارکردنەوەکان دووبارە هەڵبکرێنەوە."
+      "value": "تۆ %1$@ ئاگادارکەرەوەت هەیە و سنوورەکە %2$@ دانەیە. %3$@ دانە لاببە بۆ ئەوەی ئاگادارکردنەوەکان کارا ببنەوە."
     },
     "common_notifications_paused_description": {
       "comment": "Body text of a sheet shown when the app opens and the user has set more alerts than the app allows. It explains why notifications have stopped and what the user can do. Shown below the heading \"Notifications are paused\".",
       "english": "You have more alerts than we can deliver, so notifications are turned off for now. Remove some alerts to turn them back on.",
-      "value": "ئاگادارکەرەوەت زیاترە لەوەی بتوانین بینێرین، بۆیە ئاگادارکردنەوەکان بۆ ئێستا کوژێنراونەتەوە. هەندێک ئاگادارکەرەوە لاببە بۆ ئەوەی دووبارە هەڵیان بکەیتەوە."
+      "value": "ئاگادارکەرەوەت زیاترە لەوەی بتوانین بیاننێرین، بۆیە ئاگادارکردنەوەکان لە ئێستادا ناچالاک کراون. هەندێک ئاگادارکەرەوە لاببە بۆ ئەوەی دووبارە کارایان بکەیتەوە."
     },
     "common_notifications_paused_too_many_alerts": {
       "comment": "Short warning that the app has stopped sending notifications because the user has set too many alerts. Shown in a small message at the bottom of the screen, under the Notifications row in the menu and in notification troubleshooting. Keep it short.",
       "english": "Notifications are paused. You have too many alerts.",
-      "value": "ئاگادارکردنەوەکان ڕاگیراون. ئاگادارکەرەوەیەکی زۆرت هەیە."
+      "value": "ئاگادارکردنەوەکان ڕاگیراون. ئاگادارکەرەوەی زۆرت هەیە."
     },
     "common_notstarted": {
       "english": "Not started",
@@ -10628,7 +10628,7 @@
     "pulse admin_poll_alternative_too_long": {
       "comment": "Error in the poll editor when the text of one of the poll's answer options (alternatives) is too long to show in the apps, which cut answers off after two lines. Shown below the answer field, at the top of the poll preview and on the disabled Publish button. %@ is the maximum number of characters, e.g. 53. See poll_alternative_long.",
       "english": "Alternatives can have at most %@ characters",
-      "value": "هەر بژاردەیەک دەتوانێت زۆرترین %@ پیتی هەبێت"
+      "value": "هەر بژاردەیەک نابێت لە %@ پیت زیاتر بێت"
     },
     "pulse admin_poll_alternatives_locked": {
       "comment": "Shown in Pulse Admin when the editor changes a poll that is already published in the live match commentary. Alternatives are the answer options people can vote for in the poll.",
@@ -10808,7 +10808,7 @@
     "pulse admin_pulse_proofread_correction": {
       "comment": "Label above the corrected text, which follows on the next line. See pulse_proofread_original.",
       "english": "Suggested",
-      "value": "پێشنیار"
+      "value": "پێشنیارکراو"
     },
     "pulse admin_pulse_proofread_description": {
       "comment": "Text below the title pulse_proofread_title. Mistakes here are typos, missing words and wrong grammar.",
@@ -10818,17 +10818,17 @@
     "pulse admin_pulse_proofread_original": {
       "comment": "Label above the user's own text, which follows on the next line. See pulse_proofread_correction.",
       "english": "You wrote",
-      "value": "نووسینەکەت"
+      "value": "دەقەکەت"
     },
     "pulse admin_pulse_proofread_title": {
       "comment": "Title of a dialog with a text and a corrected version of it. The buttons are pulse_fix_and_publish and pulse_publish_anyway.",
       "english": "Fix before publishing?",
-      "value": "پێش بڵاوکردنەوە ڕاست بکرێتەوە؟"
+      "value": "پێش بڵاوکردنەوە چاک بکرێتەوە؟"
     },
     "pulse admin_pulse_publish_anyway": {
       "comment": "Button that publishes the text as it is, without corrections. See publish.",
       "english": "Publish anyway",
-      "value": "هەر بڵاوی بکەرەوە"
+      "value": "هەرچۆنێک بێت بڵاوی بکەوە"
     },
     "pulse admin_pulse_publish_failed": {
       "comment": "Error notification in Pulse Admin when an item could not be published to the live match commentary.",
