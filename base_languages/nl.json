@@ -5548,6 +5548,11 @@
       "english": "Own goal",
       "value": "Eigen goal"
     },
+    "common_page_header_accessibility": {
+      "comment": "Screen reader label for the top section of team, match, league and player pages (name, picture and details above the tabs), read when focus enters that section. The top of a page, not a headed goal (see header). See also tabs.",
+      "english": "Page header",
+      "value": "Paginakop"
+    },
     "common_panama": {
       "english": "Panama",
       "value": "Panama"
