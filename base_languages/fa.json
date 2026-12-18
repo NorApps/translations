@@ -153,7 +153,7 @@
     "accessibility_attempt_saved": {
       "comment": "A shot result description (attempt saved by keeper)",
       "english": "Attempt saved",
-      "value": "تلاش برای مهار توپ"
+      "value": "مهار شد"
     },
     "accessibility_by_date": {
       "comment": "Text shown on toggle that shows matches in a league sorted by date.",
@@ -482,7 +482,7 @@
     "accessibility_fouls_won": {
       "comment": "Number of fouls a player has won in a match",
       "english": "Fouls won",
-      "value": "پنالتی‌های اخذ شده"
+      "value": "خطاهای گرفته‌شده"
     },
     "accessibility_from_corner": {
       "comment": "A shot setup description. Goal was scored from a corner.",
@@ -567,7 +567,7 @@
     "accessibility_h2h_short": {
       "comment": "Shortname of 'Head to head'. This tab shows how two teams have fared against each other in the past. Needs to be kept short. Use 'H2h' if it makes sense in the language",
       "english": "H2H",
-      "value": "پابه‌پای هم"
+      "value": "رویارویی‌ها"
     },
     "accessibility_headed_clearances_per_90": {
       "comment": "Clearances via head per 90",
@@ -1701,7 +1701,7 @@
     "accessibility_post": {
       "comment": "A shot result description (hit the post)",
       "english": "Post",
-      "value": "پست"
+      "value": "به تیرک خورد"
     },
     "accessibility_predictor_make_predictions": {
       "comment": "Button indicating you can enter our competition where you predict who will win the tournament",
@@ -5298,7 +5298,7 @@
     "common_no_squad": {
       "comment": "Empty placeholder if there's no squad-info for the team",
       "english": "Squad not available",
-      "value": "اطلاعات بازیکنان در دسترس نمی‌باشد"
+      "value": "بازیکنان تیم در دسترس نمی‌باشد"
     },
     "common_no_suggestions": {
       "comment": "Empty placeholder if there's no quick-suggestions found",
@@ -6255,7 +6255,7 @@
     },
     "common_squad": {
       "english": "Squad",
-      "value": "اطلاعات بازیکنان"
+      "value": "بازیکنان تیم"
     },
     "common_squad_name": {
       "comment": "Used in the lineup builder for a squad name title placeholder",
@@ -6435,7 +6435,7 @@
     "common_team_form": {
       "comment": "Label for the list of the last matches for the team in the Team Profile",
       "english": "Team form",
-      "value": "آرایش تیم"
+      "value": "فرم تیم"
     },
     "common_team_form_both": {
       "comment": "W is Win, D is Draw and L is loss",
@@ -6445,7 +6445,7 @@
     "common_team_form_table": {
       "comment": "Teams form. We use this when showing the last 5 matches of the teams in table. Try to keep the translation short.",
       "english": "Form",
-      "value": "آرایش تیم"
+      "value": "فرم"
     },
     "common_team_pre_fill": {
       "comment": "A label indicating that you can prefill a team in our lineup builder, keep it brief.",
@@ -7834,7 +7834,7 @@
     "new_pause_result": {
       "comment": "Indicates that the user wants alerts when the game is paused at half time",
       "english": "Halftime result",
-      "value": "تنیجه نیمه اول بازی"
+      "value": "نتیجه نیمه اول بازی"
     },
     "new_player_not_sent_off": {
       "comment": "Information message if we have mistakenly informed of a red card earlier, this is a correction message",
@@ -8131,7 +8131,7 @@
     },
     "notifications_alert_Pause": {
       "english": "%@ %@-%@ %@\\nHalf time",
-      "value": "%@ %@-%@ %@\\nنیمه دوم"
+      "value": "%@ %@-%@ %@\\nبین دو نیمه"
     },
     "notifications_alert_PauseExtraTime": {
       "english": "%@ %@-%@ %@\\nPause in extra time",
@@ -8223,7 +8223,7 @@
     },
     "notifications_alert_missed_penalty": {
       "english": "%@%@ missed a penalty\\n%@",
-      "value": "%@%@ ضربه ی پنالتی\\n%@"
+      "value": "%@%@ پنالتی را از دست داد\\n%@"
     },
     "notifications_alert_rating": {
       "english": "%@ %@-%@ %@\\n%@%@ got a rating of %@",
@@ -8259,7 +8259,7 @@
     },
     "notifications_alert_subst_in": {
       "english": "%@ %@-%@ %@\\n%@%@ has been subbed on",
-      "value": "%@%@%@%@%@%@ با تعویض به زمین آمد"
+      "value": "%@ %@-%@ %@\\n%@%@ با تعویض به زمین آمد"
     },
     "notifications_alert_subst_out": {
       "english": "%@ %@-%@ %@\\n%@%@ has been subbed off",
@@ -9591,7 +9591,7 @@
     "notifications_player_in_starting_lineup": {
       "comment": "A user can get an alert if the player is in the lineup. \"Wayne Rooney is in starting lineup. Manchester United - Liverpool",
       "english": "%@ is in the starting lineup\\n%@ - %@",
-      "value": "%@ در ترکیب اصلی قزار دارد\\n%@ - %@"
+      "value": "%@ در ترکیب اصلی قرار دارد\\n%@ - %@"
     },
     "notifications_player_in_starting_lineup_short": {
       "comment": "A user can get an alert if the player is in the lineup. Example: \"Header: Wayne Rooney Body: Is in starting lineup. Manchester United - Liverpool\"",
