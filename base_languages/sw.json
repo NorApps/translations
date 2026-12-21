@@ -14604,7 +14604,7 @@
     "table tie-breakers_fotmob_world_ranking_last_two_years": {
       "comment": "Label on the club ranking card on a match page, in a narrow row between the two teams: the period covered by each team's trend number and small trend graph, which is always the last two years. Keep it short.",
       "english": "Last 2 years",
-      "value": "Miaka 2 iliyopita"
+      "value": "Miaka 2 ya mwisho"
     },
     "table tie-breakers_fotmob_world_ranking_places_apart": {
       "comment": "Header above a list comparing two teams' positions in the club ranking. %d is how many positions separate the two teams, e.g. \"12 places apart\" when one is 5th and the other 17th. Never shown with 0; a separate string covers teams on the same position.",
