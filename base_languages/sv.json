@@ -14599,6 +14599,32 @@
       "english": "Provisional",
       "value": "Preliminär"
     },
+    "table tie-breakers_fotmob_world_ranking_current": {
+      "comment": "Label on the club ranking card on a match page, in a narrow row between the two teams' rank numbers: the numbers on either side are each team's current position in the ranking. Keep it very short; a word like \"Now\" is fine.",
+      "english": "Current",
+      "value": "Nu"
+    },
+    "table tie-breakers_fotmob_world_ranking_last_two_years": {
+      "comment": "Label on the club ranking card on a match page, in a narrow row between the two teams: the period covered by each team's trend number and small trend graph, which is always the last two years. Keep it short.",
+      "english": "Last 2 years",
+      "value": "Senaste 2 åren"
+    },
+    "table tie-breakers_fotmob_world_ranking_places_apart": {
+      "comment": "Header above a list comparing two teams' positions in the club ranking. %d is how many positions separate the two teams, e.g. \"12 places apart\" when one is 5th and the other 17th. Never shown with 0; a separate string covers teams on the same position.",
+      "english_plurals": {
+        "one": "%d place apart",
+        "other": "%d places apart"
+      },
+      "plurals": {
+        "one": "%d placering emellan",
+        "other": "%d placeringar emellan"
+      }
+    },
+    "table tie-breakers_fotmob_world_ranking_same_rank": {
+      "comment": "Header above a list comparing two teams' positions in the club ranking, shown when both teams hold the same position. Replaces the \"%d places apart\" header in that case.",
+      "english": "Same rank",
+      "value": "Samma placering"
+    },
     "table tie-breakers_tiebreak_away_goals": {
       "comment": "A rule in the list under a league table: goals a team scored in its away matches. Also used under the head-to-head rule, for the matches between the tied teams.",
       "english": "Away goals scored",
