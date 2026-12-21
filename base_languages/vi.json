@@ -14576,6 +14576,11 @@
       "english": "Away wins",
       "value": "Số trận thắng sân khách"
     },
+    "table tie-breakers_tiebreak_condition_decisive_places": {
+      "comment": "A footnote under the list of rules below a league table, after an asterisk that also marks the head-to-head rules it applies to: those rules only count when the teams level on points are competing for the title, promotion, relegation or a place that qualifies for another competition or a play-off. Otherwise they are not used.",
+      "english": "Only when the tie decides the title, promotion, relegation or a qualification place",
+      "value": "Chỉ khi việc bằng điểm quyết định chức vô địch, thăng hạng, xuống hạng hoặc một suất tham dự"
+    },
     "table tie-breakers_tiebreak_condition_min_meetings": {
       "comment": "A footnote under the list of rules below a league table, after an asterisk that also marks the head-to-head rules it applies to: those rules only count once the teams level on points have played each other at least this many times. %d is the number of matches between them.",
       "english_plurals": {
