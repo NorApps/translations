@@ -220,6 +220,11 @@
       "english": "Company",
       "value": "الشركة"
     },
+    "accessibility_connect_to_phone": {
+      "comment": "Button on the watch's list of all of today's matches, shown when the watch app runs without the phone app (\"Use as standalone\") but the FotMob phone app can now be found. Tapping it gets the user's followed teams and leagues from the phone, and the watch then shows only those. Keep it short.",
+      "english": "Connect to phone",
+      "value": "الاتصال بالهاتف"
+    },
     "accessibility_continue_action": {
       "comment": "Generic Continue button label used to advance to the next step.",
       "english": "Continue",

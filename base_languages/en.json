@@ -176,6 +176,10 @@
       "comment": "Text on button or link that redirects to the About us page with information about our company.",
       "value": "Company"
     },
+    "accessibility_connect_to_phone": {
+      "comment": "Button on the watch's list of all of today's matches, shown when the watch app runs without the phone app (\"Use as standalone\") but the FotMob phone app can now be found. Tapping it gets the user's followed teams and leagues from the phone, and the watch then shows only those. Keep it short.",
+      "value": "Connect to phone"
+    },
     "accessibility_continue_action": {
       "comment": "Generic Continue button label used to advance to the next step.",
       "value": "Continue"
