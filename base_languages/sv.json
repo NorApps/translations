@@ -10714,11 +10714,6 @@
       "english": "Please fill out all required fields",
       "value": "Fyll i alla obligatoriska fält"
     },
-    "pulse admin_pulse_fix_and_publish": {
-      "comment": "Button that corrects the text and publishes it. See publish.",
-      "english": "Fix and publish",
-      "value": "Rätta och publicera"
-    },
     "pulse admin_pulse_go_to_publish": {
       "comment": "Button in the Pulse Admin form that scrolls to the preview of the item being created, where the Publish button is. The Publish part should be the same as the translation for the Publish button: See publish.",
       "english": "Go to Publish",
@@ -10805,29 +10800,14 @@
       "value": "Förhandsvisning"
     },
     "pulse admin_pulse_proofread_correction": {
-      "comment": "Label above the corrected text, which follows on the next line. See pulse_proofread_original.",
+      "comment": "Name of a list with the corrected word, for screen readers.",
       "english": "Suggested",
       "value": "Förslag"
     },
     "pulse admin_pulse_proofread_description": {
-      "comment": "Text below the title pulse_proofread_title. Mistakes here are typos, missing words and wrong grammar.",
+      "comment": "Read out by screen readers when mistakes are underlined in the user's own text. Mistakes here are typos, missing words and wrong grammar.",
       "english": "We found possible mistakes in the text.",
       "value": "Vi hittade möjliga fel i texten."
-    },
-    "pulse admin_pulse_proofread_original": {
-      "comment": "Label above the user's own text, which follows on the next line. See pulse_proofread_correction.",
-      "english": "You wrote",
-      "value": "Du skrev"
-    },
-    "pulse admin_pulse_proofread_title": {
-      "comment": "Title of a dialog with a text and a corrected version of it. The buttons are pulse_fix_and_publish and pulse_publish_anyway.",
-      "english": "Fix before publishing?",
-      "value": "Rätta före publicering?"
-    },
-    "pulse admin_pulse_publish_anyway": {
-      "comment": "Button that publishes the text as it is, without corrections. See publish.",
-      "english": "Publish anyway",
-      "value": "Publicera ändå"
     },
     "pulse admin_pulse_publish_failed": {
       "comment": "Error notification in Pulse Admin when an item could not be published to the live match commentary.",
