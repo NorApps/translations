@@ -8373,6 +8373,10 @@
       "comment": "Button in Pulse Admin that stops moving an item, leaving it where it was in the live match commentary. See pulse_move.",
       "value": "Cancel move"
     },
+    "pulse admin_pulse_checking_text": {
+      "comment": "Explains why a button can't be pressed yet, for the few seconds it takes to check the user's own text for typos. Short.",
+      "value": "Checking the text..."
+    },
     "pulse admin_pulse_could_not_delete_item": {
       "comment": "Error notification in Pulse Admin when an item could not be deleted from the live match commentary.",
       "value": "Could not delete the item"

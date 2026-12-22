@@ -10703,6 +10703,11 @@
       "english": "Cancel move",
       "value": "Ghairi kusogeza"
     },
+    "pulse admin_pulse_checking_text": {
+      "comment": "Explains why a button can't be pressed yet, for the few seconds it takes to check the user's own text for typos. Short.",
+      "english": "Checking the text...",
+      "value": "Inakagua maandishi…"
+    },
     "pulse admin_pulse_could_not_delete_item": {
       "comment": "Error notification in Pulse Admin when an item could not be deleted from the live match commentary.",
       "english": "Could not delete the item",
