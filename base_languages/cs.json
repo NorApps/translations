@@ -8558,6 +8558,19 @@
       "english": "%@ days",
       "value": "%@ d"
     },
+    "notifications_days_until_match_start_plural": {
+      "comment": "Countdown shown for an upcoming match, where %d is the number of days until it starts.",
+      "english_plurals": {
+        "one": "%d day",
+        "other": "%d days"
+      },
+      "plurals": {
+        "few": "%d dny",
+        "many": "%d dne",
+        "one": "%d den",
+        "other": "%d dní"
+      }
+    },
     "notifications_defense": {
       "english": "Defense",
       "value": "Obrana"

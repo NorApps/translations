@@ -5566,7 +5566,7 @@
     },
     "common_ongoing": {
       "english": "Ongoing",
-      "value": "تلعب الأن"
+      "value": "تلعب الآن"
     },
     "common_ontarget_scoring_att_subtitle": {
       "english": "Total shots on target",
@@ -8590,7 +8590,21 @@
     },
     "notifications_days_until_match_start": {
       "english": "%@ days",
-      "value": "%@ ايام"
+      "value": "%@ أيام"
+    },
+    "notifications_days_until_match_start_plural": {
+      "comment": "Countdown shown for an upcoming match, where %d is the number of days until it starts.",
+      "english_plurals": {
+        "one": "%d day",
+        "other": "%d days"
+      },
+      "plurals": {
+        "few": "%d أيام",
+        "many": "%d يومًا",
+        "one": "يوم واحد",
+        "other": "%d يوم",
+        "two": "يومان"
+      }
     },
     "notifications_defense": {
       "english": "Defense",

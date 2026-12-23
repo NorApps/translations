@@ -8490,6 +8490,16 @@
       "english": "%@ days",
       "value": "%@ 天"
     },
+    "notifications_days_until_match_start_plural": {
+      "comment": "Countdown shown for an upcoming match, where %d is the number of days until it starts.",
+      "english_plurals": {
+        "one": "%d day",
+        "other": "%d days"
+      },
+      "plurals": {
+        "other": "%d 天"
+      }
+    },
     "notifications_defense": {
       "english": "Defense",
       "value": "防守"
