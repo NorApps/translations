@@ -4696,7 +4696,7 @@
         "other": "%d hours ago"
       },
       "plurals": {
-        "one": "Il ya %d heure",
+        "one": "Il y a %d heure",
         "other": "Il y a %d heures"
       }
     },
