@@ -10719,7 +10719,7 @@
     "pulse admin_pulse_checking_text": {
       "comment": "Explains why a button can't be pressed yet, for the few seconds it takes to check the user's own text for typos. Short.",
       "english": "Checking the text...",
-      "value": "دەقەکە دەپشکنین…"
+      "value": "پشکنینی دەقەکە..."
     },
     "pulse admin_pulse_could_not_delete_item": {
       "comment": "Error notification in Pulse Admin when an item could not be deleted from the live match commentary.",
@@ -14620,14 +14620,14 @@
         "other": "%d places apart"
       },
       "plurals": {
-        "one": "%d پلە جیاوازی",
-        "other": "%d پلە جیاوازی"
+        "one": "%d جیاوازی ڕیزبەندی",
+        "other": "%d جیاوازی ڕیزبەندی"
       }
     },
     "table tie-breakers_fotmob_world_ranking_same_rank": {
       "comment": "Header above a list comparing two teams' positions in the club ranking, shown when both teams hold the same position. Replaces the \"%d places apart\" header in that case.",
       "english": "Same rank",
-      "value": "هەمان پلە"
+      "value": "هەمان ڕیزبەندی"
     },
     "table tie-breakers_tiebreak_away_goals": {
       "comment": "A rule in the list under a league table: goals a team scored in its away matches. Also used under the head-to-head rule, for the matches between the tied teams.",
@@ -14642,7 +14642,7 @@
     "table tie-breakers_tiebreak_condition_decisive_places": {
       "comment": "A footnote under the list of rules below a league table, after an asterisk that also marks the head-to-head rules it applies to: those rules only count when the teams level on points are competing for the title, promotion, relegation or a place that qualifies for another competition or a play-off. Otherwise they are not used.",
       "english": "Only when the tie decides the title, promotion, relegation or a qualification place",
-      "value": "تەنها کاتێک یەکسانییەکە پاڵەوانێتی، بەرزبوونەوە، دابەزین یان شوێنی بەشداریکردن یەکلا دەکاتەوە"
+      "value": "تەنها کاتێک یەکسانبوونەکە پاڵەوانێتی، سەرکەوتن، دابەزین یان پلەی سەرکەوتن یەکلا دەکاتەوە"
     },
     "table tie-breakers_tiebreak_condition_min_meetings": {
       "comment": "A footnote under the list of rules below a league table, after an asterisk that also marks the head-to-head rules it applies to: those rules only count once the teams level on points have played each other at least this many times. %d is the number of matches between them.",
