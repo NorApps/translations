@@ -8428,6 +8428,11 @@
       "english": "Manage all your active news, team, player and league notifications",
       "value": "သင်ရွေးချယ်ထားသည့် သတင်း၊ အသင်း၊ ကစားသမားနှင့် လိဂ် အသိပေးချက်များကို စီမံခန့်ခွဲရန်"
     },
+    "notifications_changing_language": {
+      "comment": "Message shown for a moment after the user has picked another language for the app, just before the app restarts in that language.",
+      "english": "Changing language...",
+      "value": "ဘာသာစကား ပြောင်းနေသည်..."
+    },
     "notifications_china": {
       "comment": "Country name used in tv guide page on web",
       "english": "China",
@@ -8446,6 +8451,11 @@
       "comment": "Label indicating it applies to confirmed transfers only",
       "english": "Confirmed transfers",
       "value": "အတည်ပြုပြီး အပြောင်းအရွှေ့များ"
+    },
+    "notifications_could_not_open_link": {
+      "comment": "Message shown when a link can't be opened, for example because no web browser is installed.",
+      "english": "Could not open the link",
+      "value": "လင့်ခ်ကို ဖွင့်၍မရပါ"
     },
     "notifications_croatia": {
       "english": "Croatia",

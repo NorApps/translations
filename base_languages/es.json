@@ -8446,6 +8446,11 @@
       "english": "Manage all your active news, team, player and league notifications",
       "value": "Gestiona todas las notificaciones activas sobre noticias, equipo, jugador y liga."
     },
+    "notifications_changing_language": {
+      "comment": "Message shown for a moment after the user has picked another language for the app, just before the app restarts in that language.",
+      "english": "Changing language...",
+      "value": "Cambiando el idioma..."
+    },
     "notifications_china": {
       "comment": "Country name used in tv guide page on web",
       "english": "China",
@@ -8464,6 +8469,11 @@
       "comment": "Label indicating it applies to confirmed transfers only",
       "english": "Confirmed transfers",
       "value": "Noticias de traspasos confirmados"
+    },
+    "notifications_could_not_open_link": {
+      "comment": "Message shown when a link can't be opened, for example because no web browser is installed.",
+      "english": "Could not open the link",
+      "value": "No se pudo abrir el enlace"
     },
     "notifications_croatia": {
       "english": "Croatia",
